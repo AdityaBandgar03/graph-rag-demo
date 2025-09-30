@@ -1,0 +1,58 @@
+CUSTOMER #: 1555 409220
+*INVOICE* S U B A R U , I N C .
+JONATHAN N PERKINS 14 3 B O S T O N P O S T R O A D · M IL F O R D , C T 06 4 6 0
+5 CLINTON STREET (2 0 3) 8 8 2- 56 8 6
+MILFORD, CT 06460 PAGE 1
+HOME:203-393-1993 CONT:203-393-1993
+BUS: CELL: S E R V I C E A D V IS O R : 257 SHANA COSTA
+COLOR YEAR MAKE/MODEL VIN LICENSE MILEAGE IN / OUT TAG
+GREEN 06 VOLVO XC90 YV4CZ592X61258756 AV90421 180283/180283 T8865
+DEL. DATE PROD. DATE WARR. EXP. PROMISED PO NO. RATE PAYMENT INV. DATE
+20SEP23 IS
+20SEP23 DD 20:00 20SEP23 169.99 CASH 26SEP23
+R . O . O P E NE D RE A D Y O P TI O N S: DLR:010-261 ENG:2.5_Liter
+11:13 20SEP23 14:38 26SEP23
+LINE OPCODE TECH TYPE HOURS LIST NET TOTAL
+A CUSTOMER STATES CHECK ENGINE LIGHT ON
+CEL SUBLET TO BRANCA'S AUTO FOR REPAIRS
+103 C 0.00 0.00
+SUBL BRANCA'S AUTO PO#199261
+C 1432.86 1432.86
+****************************************************
+B KEEP YOUR VEHICLE IN TOP CONDITION. LET OUR FACTORY TRAINED
+TECHNICIANS PERFORM A THOROUGH 25 POINT INSPECTION ON VEHICLE
+CAUSE: PERFORMED INSPECTION
+99P KEEP YOUR VEHICLE IN TOP CONDITION. LET OUR
+FACTORY TRAINED TECHNICIANS PERFORM A
+THOROUGH 25 POINT INSPECTION ON VEHICLE
+103 C 0.00 0.00
+****************************************************
+C KELLY SHAARVA 475-300-7770
+OO CONTACT
+103 C 0.00 0.00
+****************************************************
+**THANK YOU FOR CHOOSING DAN PERKINS SUBARU.
+WE APPRECIATE YOUR BUSINESS & VALUE YOUR FEED
+BACK!WE HOPE YOU CAN RECOMMEND US TO FAMILY &
+FRIENDS IN THE FUTURE.IF YOU HAVE QUESTIONS
+OR CONCERNS PLEASE CALL MARC MESIDOR 203-882-
+5696 OR EMAIL MARC@DANPERKINS.COM**
+DESCRIPTION TOTALS
+DISCLAIMEROFWARRANTIESAny warranties on the products sold hereby
+0.00
+are those made by the manufacturer. The seller hereby expressly disclaims Mon - Fri LABOR AMOUNT
+all w ar ra nt ies , e ith er e xp re ss o r im pl ied , in cl ud ing an y im p lie d w arr an ty of 8: 00 a m - 5 :0 0 pm PA R TS A M O UN T 0.00
+m as e s r u c m ha e n s ta n b o ili r ty a u o t h r o r f i i z t n e e s ss an f y o r o t a he p r a r p t e ic r u s l o a n r t p o u r a p s o s s u e m , e an fo d r th i t e an s e y ll e li r a b n i l e it i y the in r Sa t GA S , O IL , L U BE 0.00
+co nn ec tio n w it h th e sa le o f sa id p ro du ct s. A ny lim ita ti on c o nta in ed he re in 8: 00 a m - 2 :0 0 pm SU B LE T AM O U N T 1432.86
+do es n ot ap pl y w h er e pro h ibi ted b y law . 0.00
+MISC. CHARGES
+1432.86
+We guarantee our work for 1 year or 12,000 miles whichever comes first. TOTAL CHARGES
+0.00
+LESS INSURANCE
+90.99
+SALES TAX
+PLEASE PAY
+Da te: __ __ __ __ ___ __ _ C ust om er S ign atu re :__ __ __ __ __ __ __ __ __ __ __ __ __ __ __ __ ___ __ __ __ __ __ __ _ TH IS AM O U N T 1523.85
+CUSTOMER COPY
+Copyright 2014 CDK Global, LLC SERVICE INVOICE TYPE 2 - SI2C - IMAGING

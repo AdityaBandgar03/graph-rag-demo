@@ -1,0 +1,53 @@
+--- Page 1 ---
+Sanders, Gale & Russell
+A Division Of Morgillo & Flynn
+
+555 Long Wharf Drive-ist Floor
+
+New Haven, CT 065114
+
+USA
+
+Voice: 1-203-624-4157
+Fax: 1-203-624-4462
+
+Bill To:
+
+Perkins & Associates
+30 Lucy Street
+Woodbridge, CT 06525
+
+Invoice Number: 98634
+Invoice Date: Jul 20, 2023
+Page: 1
+
+{Ship to:
+
+Jonathan Perkins
+30 Lucy Street
+Woodbridge, CT 06525
+
+[: Customer ID Customer PO Payment Terms
+Perkins & Assoc~ Net 30 Days
+Sales Rep ID Shipping Method Ship Date __Due Date
+US Mail 8/19/23
+| Quantity : Description Unit Price il Amount
+a SKAARVA V SARBIESKI r
+JULY 11, 2023
+DEPOSITION OF STEPHEN BENANTI
+79.00 |ORIG & | COPY 4.25 335.75
+79.00 | EXPERT TESTIMONY 0.75 59.25
+1.00 | ATTENDANCE 95.00 95.00
+1.00 | ZOOM SETUP 50.00 50.00
+1.00 | SHIPPING & HANDLING 15.00 15.00
+
+TAX ID 06-1332236
+
+[ Subtotal — 555.00
+Sales Tax 35.24
+Total Invoice Amount 590.24
+Payment/Credit Applied :
+
+TOTAL | 590.24
+
+We are pleased to accept payment by check or credit card.

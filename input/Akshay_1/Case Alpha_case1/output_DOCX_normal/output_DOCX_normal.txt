@@ -1,0 +1,157 @@
+Here is the text extracted from the image:
+
+
+GEICO
+geico.com
+
+EOR #: GG7266124
+
+New Jersey
+
+Receive Date          : 10/31/2024                  Claim Number          : 8817887530000001
+Service Provider     : REVIVE ORTHOPEDICS AND      Date Of Loss          : 07/26/2024
+WELLNESS LLC BERGER, PETER
+
+571 Lafayette Ave
+Hawthorne, NJ 07506-2424
+
+Case Number          :
+Billing Provider     : REVIVE ORTHOPEDICS AND      Patient               : ROJAS, ANGEL
+WELLNESS LLC                                        268 SPRING ST # 2
+                                                    Paterson, NJ 07503-3041
+
+XX-XXX7214         711 32nd Street 2nd Fl       Patient Account #     : 719
+Union City, NJ 07087-2418                           Adjuster Name         : Rachel Richards
+
+Dates Of Service    : 10/09/2024 - 10/09/2024     Carrier               : GEICO
+                                                    PO Box 9515
+                                                    Fredericksburg, VA 22403-9515
+
+Diagnostic Codes    Description
+M62.830            Muscle spasm of back
+M99.01             Segmental and somatic dysfunction of cervical region
+M54.12             Radiculopathy, cervical region
+M99.07             Segmental and somatic dysfunction of upper extremity
+M99.03             Segmental and somatic dysfunction of lumbar region
+M99.02             Segmental and somatic dysfunction of thoracic region
+M54.16             Radiculopathy, lumbar region
+M54.5              Low back pain
+M54.6              Pain in thoracic spine
+M54.2              Cervalgia
+
+LINE DOS   PROC CODE   MOD DESCRIPTION               UNITS   CHARGE   REDUCTION   *PEN   PROVIDER   EXPLANATION
+1          10/09/24    98941   Chiropract manj 3-4 reglons   1.0     $54.40   $0.00       $0.00   $54.40   BA
+2          10/09/24    98943   Chiropract manj xtrspinl 1/>  1.0     $37.14   $0.00       $0.00   $37.14   BA
+3          10/09/24    G0283   Elec stim other than wound     1.0     $20.14   $6.68       $0.00   $13.46   FS_NJ_$105CAP
+4          10/09/24    97140   Manual therapy 1/> regions     1.0     $44.47   $44.47      $0.00   $0.00   NCCI_E11
+
+Total Lines : 4
+
+$156.15   $51.15       $0.00   $105.00
+
+Track your medical claims submitted to GEICO by enrolling in our online Medical Provider Claim Tracking website at:
+https://partners.geico.com/mpctweb.
+
+Medical Providers: Submit your medical claims and documentation to GEICO electronically. Contact our clearinghouse at:
+www.cariskic.com or call 888-207-6366.
+
+For questions regarding payment please contact GEICO. For questions regarding this EOR please call 1(877)308-8599.6
+**Claim Information**
+
+* Claim Number : 8817887530000001
+* Total Charges : $156.15
+* EOR # : GG7266124
+
+**Billing and Service Provider Information**
+
+* Billing Provider : REVIVE ORTHOPEDICS AND WELLNESS LLC
+* Service Provider : REVIVE ORTHOPEDICS AND WELLNESS LLC BERGER, PETER
+
+**Patient Information**
+
+* Patient Name : ROJAS, ANGEL
+* Dates of Service : 10/09/2024 - 10/09/2024
+
+**Reimbursement Details**
+
+* Reimbursement Amount : $ 105.00
+* Previous Reimbursement Amount : $ 0.00
+* Difference in Reimbursement Amount : $ 0.00
+* Apportionment Amount : $ 0.00
+* Less Deductible : $ 0.00
+* Limited Benefits/Copay : $ 21.00
+* EOR Check Amount : $ 84.00
+
+**Explanation of Review Amount**
+
+| EXPLANATION | EXPLANATION FOR THE REVIEW AMOUNT | REF LINE NUMBER |
+| --- | --- | --- |
+| BA | Billed Amount. | 1, 2 |
+| FS_NJ_$105CAP | Per N.J.A.C. 11:3-29.4(m), the daily maximum allowable fee shall be $105.00 for the physical medicine and rehabilitation CPT codes listed in subchapter appendix, exhibit 6, incorporated herein by reference, that are commonly provided together. | 3 |
+| NCCI_E11 | Per the National Correct Coding Initiative, the procedure designated by the component code is considered integral to the successful accomplishment of the comprehensive procedure and does not represent a separately identifiable, unrelated procedure. | 4 |
+
+**Comments and Contact Information**
+
+* Comments: Questions regarding this review may be directed to:
+ISG
+P.O. Box 1247
+Daphne, AL 36526
+
+**Additional Information**
+
+* All BILL appeals MUST BE MAILED TO THE ABOVE ADDRESS
+* Track your medical claims submitted to GEICO by enrolling in our online Medical Provider Claim Tracking website at: https://partners.geico.com/mpctweb.
+* Medical Providers: Submit your medical claims and documentation to GEICO electronically. Contact our clearinghouse at: www.cariskic.com or call 888-207-6366.
+* For questions regarding payment please contact GEICO. For questions regarding this EOR please call 856-703-2946.
+
+Page 2 of 6
+Claim Number : 8817887530000001                 Total Charges : $156.15                 EOR # GG7266124
+
+Billing Provider : REVIVE ORTHOPEDICS AND WELLNESS LLC
+
+Service Provider : REVIVE ORTHOPEDICS AND WELLNESS LLC BERGER, PETER
+
+Patient Name : ROJAS, ANGEL                     Dates of Service : 10/09/2024 - 10/09/2024
+
+
+"No health care provider may demand or request any payment from any person in excess of those permitted by N.J.A.C. 11:3-29, and that no person is liable to any health care provider for any amount of money which results from charging of fees in excess of those permitted by N.J.A.C. 11:3-29, pursuant to N.J.S.A. 39:6A-4.6"
+
+WARNING: N.J. Stat. 17:33A-6 states: "Any person who knowingly files a statement of claim containing any false or misleading information is subject to criminal and civil penalties."
+
+ASSIGNMENT OF BENEFITS
+
+Assignment of an Insured's/ Eligible Injured Person's rights to receive benefits for medically necessary treatment, durable medical equipment, tests or other services is prohibited except to licensed health care providers who must agree to:
+
+a. Fully Comply with GEICO's Decision Point Review Plan, including Precertification requirements,
+
+b. Comply with the terms and conditions of GEICO's Family Automobile Insurance Policy,
+
+c. Provide complete and legible medical records or other pertinent information when requested by us,
+
+d. Complete the "Internal Appeals Process" which shall be a condition precedent to the filing of a demand for Dispute Resolution for any issue related to bill payment, bill processing, Decision Point Review Request or Precertification requests. Completion of the internal appeal process means timely submission of an appeal, receipt of the response, and completion of the expiration of the forty five (45) calendar day waiting period for post-service appeals, prior to filing for alternate dispute resolution. Except for emergency care as defined in N.J.A.C. 11:3-4.2, any treatment that is the subject of the appeal that is performed prior to the receipt by the provider of the appeal decision shall invalidate the assignment of benefits.
+
+e. Submit disputes to Dispute Resolution pursuant to N.J.A.C. 11:3-5,
+
+f. Submit to statements and/or Examinations Under Oath as often as deemed reasonable and necessary.
+
+Failure by the health care provider to comply with all the foregoing requirements will render any Assignment of Benefits null and void. Should the health care provider accept direct payment of benefits, the health care provider is required to hold harmless the Insured/ Eligible Injured Person and GEICO for any reduction of payment for services caused by the health care provider's failure to comply with the terms of the Insured's policy and this Plan. Should the assignee choose to retain an attorney to handle the Internal Appeals Process, they do so at their own expense.
+
+GEICO's Conditional Assignment of Benefits is the only valid assignment of benefits. The assignee agrees that GEICO has the right to reject, terminate or revoke the GEICO conditional Assignment of Benefits. An assignment of benefits may require GEICO's written consent.
+
+INTERNAL APPEAL PROCESS
+
+"Services" is defined as performance or issuance of the requested medical procedure, treatment, diagnostic test, other service and/or durable medical equipment.
+
+Pre-service Appeals:
+
+A pre-service appeal is an appeal of a decision point review and/or precertification denial or modification prior to performance or issuance of the requested medical procedure, treatment, diagnostic test, or other service, and/or durable medical equipment and prescriptions.
+
+If a health care provider disagrees with our determination related to Decision Point Review or Precertification of services, then the health care provider must submit a completed New Jersey PIP Pre-Service Appeal form for reconsideration of the decision. Medical necessity appeals of denial of Decision Point Review or Precertification requests must only be made as a pre-service appeal. The appeal must be submitted on the New Jersey PIP Pre-Service Appeal form and all fields 1-34 must be completed in order to be considered. If either the New Jersey PIP Pre-Service Appeal form is not submitted or if any fields on the New Jersey PIP Pre-Service Appeal form are not completed then the Appeal will be administratively denied. In
+
+Track your medical claims submitted to GEICO by enrolling in our online Medical Provider Claim Tracking website at: https://partners.geico.com/mpctweb.
+
+Medical Providers: Submit your medical claims and documentation to GEICO electronically. Contact our clearinghouse at: www.cariskic.com or call 888-207-6366.
+
+For questions regarding payment please contact GEICO. For questions regarding this EOR please call 856-703-2946.
+
+Page 3 of 6

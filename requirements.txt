@@ -1,0 +1,25 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+langchain-text-splitters
+tqdm
+PyPDF2
+pdfplumber
+python-docx
+python-pptx
+tqdm
+networkx
+openai
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt == 4.3.0
+sqlmodel
+pytesseract
+Pillow
+pdf2image
+graphrag
+pandas
+PyYAML
+starlette

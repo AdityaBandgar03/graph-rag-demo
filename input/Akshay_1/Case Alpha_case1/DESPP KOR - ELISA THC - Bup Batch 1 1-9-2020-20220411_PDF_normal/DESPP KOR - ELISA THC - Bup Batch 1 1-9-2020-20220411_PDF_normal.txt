@@ -1,0 +1,464 @@
+--- Page 1 ---
+ELISA : THC-Bup
+
+Batch ID: 1/9/20
+
+Analyst Run Review
+
+Calibrators / Controls Acceptable
+Vial Position Verified:
+
+Reagents Verified:
+
+Run Acceptable
+
+Analyst / Initial:
+
+Analytical Review:
+
+Run Acceptable
+
+Initial:
+
+Batch #:
+
+1/22/2020
+
+as frore
+
+DSS-19-007245 3 TX O.C.M.E. "Specimen(s)"
+
+Page 1 of 1
+
+--- Page 2 ---
+Batch Type: ELISA - BUP-THC —-TQ9X CONFIRM WORKLIST Batch 1D: ELISA #4 |/ Pe
+
+ro om 16 "yff2020 TLL
+
+Extracted By / Date: 9IET35050ZGHN6
+Run Date:
+Sequence:
+
+Instrument ELI SA ~ 4 Data Aau. File: Print Date: 1/9/2020
+
+Case/Request # Evid # Notes: Alj aliquots were 400 ulx4, unless menti oned
+
+1/9/2020 Page 1 of 4
+
+Qs
+
+--- Page 3 ---
+Case/Request #
+
+1/9/2020 Page 2 of 4
+
+--- Page 4 ---
+Case/Request #
+
+ann
+
+1/9/2020 Page 3 of 4
+
+--- Page 5 ---
+Case/Request # Evid #
+
+DSS-19-007245 003
+
+003
+
+@03-001>
+
+003-002
+003-003
+
+1/9/2020
+
+TX 0.C.M.E. "Specimen(s)"
+blood (peripheral)
+
+vitreous
+
+urine
+
+Page 4 of 4
+
+Ge
+
+--- Page 6 ---
+REQUESTS AWAITING CONFIRMATION RESULTS
+eB
+
+Case # Evid # Req# ReqDate Evid Type Notes:
+
+Toxicology OCME
+
+$$$ a ‘
+1/7/2020 ; Page 1 of 2
+
+--- Page 7 ---
+Evid # Req# ReqDate Evid Type Notes:
+
+DSS-19-007245 003-001 0003 12/27/2019 blood
+
+ELISA-THC_Bup Total Cases: 74 Total Requests: 74
+
+1/7/2020 Page 2 of 2
+
+CS
+
+--- Page 8 ---
+REQUESTS AWAITING CONFIRMATION RESULTS
+
+Case # Evid # Req# ReqDate Evid Type Notes:
+
+Drug Analysis
+
+ELISA-THC_Bup Total Cases: 18 Total Requests: 18
+
+ng nn
+
+1/7/2020 . Page 1 of 1
+
+--- Page 9 ---
+Run Sheet: ELISA (ELISA-01) Dynex DSX Batch: #1
+Analyst / Operator: AB
+Batch Date: 1/9/2020
+
+. Being
+Date Validated /
+Reagen Suppli . Validated | Expiration Date Vendor
+gents / Supplies Revalidated P
+
+6-Acetylmorphine 6AF-0008B 09/27/18 AB 01/19/19 Neogen
+a i
+
+Amphetamine AUF-0125/B 07/26/19 AB | 10/16/19 Neogen
+
+Barbiturates BAF-0098B 08/22/19 AB ia 02/19/20 Neogen
+
+Benzodiazepines BGF-0137B 10/24/18 AB 09/19/19 Neogen
+
+i: |
+
+Buprenorphine BPF-0055B 11/20/19 AB 07/17/20 Neogen
+
+Cocaine/Benzoylecgonine BZ2F-0016B 10/26/18 AB 08/06/19 L Neogen
+
+Q! Fentanyl FEF-0046B 09/19/18 AB 07/09/19 Neogen
+
+&
+
+(7)
+
+4 Methadone MNF-0066/B 10/04/18 AB 03/19/19 Neogen
+Methamphetamine MMF-0108B 07/26/19 AB 09/25/19 Neogen
+Opiates (Morphine) MOF-0123B 10/24/18 AB 07/23/19 Neogen
+Oxycodone/Oxymorphone OXF-0086B 08/31/18 AB 07/31/19 Neogen
+
+—_—____
+Phencyclidine (PCP) PCF-0084B 10/15/18 AB 06/12/19 Neogen
+THC (Cannabinoids) TCF-0138B 03/04/19 AB 01/21/20 Neogen |
+Zolpidem ZPF-0027B 09/14/18 AB 03/25/19 Neogen
+08/09/18 AB |
+Working Drug Solution #1 08/03/18 AB Revalidated 08/21/20
+
+és 08/21/19 AB
+
+° 09/27/18 AB
+
+#) Working Drug Solution #2 09/24/18 AB Revalidated 09/13/20
+
+<
+
+8 09/13/19 AB
+
+= 08/09/18 AB
+
+i} Working Drug Solution #3 08/03/18 AB Revalidated 08/21/20
+
+o 08/21/19 AB
+
+10/16/17 JV
+Working Drug Solution #4 10/13/17 JV Revalidated 10/16/19
+10/16/18 AB |
+Wash Buffer 10x (Concentrate) 181010 04/26/19 AB 10/10/20 Neogen |
+
+” EIA Buffer 180823 08/21/19 AB 05/21/20 Neogen
+
+<
+
+°
+
+= Substrate (Enhanced K-Blue) 180504 04/26/19 AB 05/04/22 Neogen
+
+Te)
+
+” oe Stop Solution 1 170630 08/05/19 AB 08/05/20 Neogen
+
+o
+
+= ‘G’ 03/14/19 DFB
+
+O} Blank Blood ARC (KS) 04/11/19 #8 AB 04/11/20
+Deionized Water Millipore Milli-Q
+
+Comments / Notes: THC-Bup Only Ra
+
+--- Page 10 ---
+ozoz/oh G #¥ YSITA
+
+[(2) T-€-SbZZ-61] = 84
+[(t) T-€-Sb7Z-6T] = 24
+
+LOHL) € SOd] = ZV
+[(dNg) Z SOd] = TV
+
+O
+
+©
+
++
+vt
+uL
+
+no
+al
+LL
+
+QQO
+Gee
+é)
+
+®
+@
+®
+
+TY
+aa
+fa)
+
+—
+N
+a
+[a)
+
+-
+od
+[a)
+
+f=)
+a
+a
+
+Ge
+
+eeeeee
+
+°
+Sol
+[ea]
+
+] 6g
+
+DOO
+
+isa)
+Os!
+xt
+
+Seeeee
+
+See
+
+ae aaa
+a rt
+(sa) O
+
+ice)
+<
+
+©)
+©)
+©)
+62)
+@)
+)
+a)
+
+QoQ
+as)
+€
+
+coce ces
+
+QO
+VO VEE :
+
+ICOOGGGe
+
+QOS
+eececec
+
+~m
+&
+O
+Per]
+5°
+co
+
+a)
+Qu
+E
+[0]
+
+)
+
+--- Page 11 ---
+CA. \THCORATEO1-09-20 AB DAT Rinted an 1/90/2020 a 2:20:00 Rv
+RaelID THCORATEO1-09-20 AB
+
+1 2 3 4
+
+[POS 3 (THC)}
+0.248
+POS
+
+24.951
+
+(19-7245-9-4 (1) [CO 3 (THC)]
+0.798 0.700
+NEG POS
+
+80.298 70.435
+
+KRKEKK
+KEK
+|
+|
+REKKK
+REEKK
+
+4 5 6 7 8 9 10 11
+[...] Indicates manual SID entry or manual pipetting
+***** Indicates an unread well or value out of range
+* Indicates an unread well or value out of range
+# Indicates combined data
+
+0.766 but less than 0.766
+0.766 but less than 0.766
+
+--- Page 12 ---
+C\ .\BUPRATEO1-09-20 AB DAT
+RaelD BLPRATEO1-09-20 AB
+1 2 3
+NEG1
+0.863
+
+NEG1
+100.000
+
+[POS 2 (BUP)]
+0.151
+POS
+17.514
+
+Rirnted on 1/9/2020 42 3:00:16 AM
+
+(19-7245-3-1 (1)]
+0.674
+NEG
+
+78.100
+
+[19-7245-3-1 (2)]
+0.663
+NEG
+
+76.768
+
+5 6 7 8 9 10 11
+[...] Indicates manual SID entry or manual pipetting
+** Indicates an unread well or value out of range
+* Indicates an unread well or value out of range
+# Indicates combined data
+
+0.441 but less than 0.441
+0.441 but less than 0.441
+
+[CO 2 (BUP)]
+0.452
+NEG
+
+52.320
+
+--- Page 13 ---
+REQUESTS AWAITING CONFIRMATION RESULTS
+
+Cases assigned fo THC Quant fom this batch.
+
+Case # Evid # Req# Req Date Evid Type Notes:
+
+Toxicology OCME
+
+THC Blood Total Cases: 11 Total Requests: 11
+
+1/9/2020 Page 1 of 1
+
+Ga
+
+--- Page 14 ---
+REQUESTS AWAITING CONFIRMATION RESULTS
+
+Cases assigned fo Quent frm this batch.
+
+Case # Evid # Req# ReqDate Evid Type Notes:
+
+Drug Analysis
+
+THC Blood Total Cases: 3 Total Requests: 3
+
+1/9/2020 Page 1 of 1
+
+Ge
+
+--- Page 15 ---
+DESPP Toxicology, State of CT
+ELISA-01: Screening Report
+
+Sample ID: CO 2 (BUP) Analyst: Ra
+Assay Result Sample Neg.OD Cutoff Cutoff Test Test
+. OD OD (ng/mL) Date Time
+
+Buprenorphine blood
+
+NEG 0.452 0.863 0.441 1.000 1/9/2020 2:32:36 P
+
+--- Page 16 ---
+DESPP Toxicology, State of CT
+ELISA-01: Screening Report
+
+Sample ID: CO 3 (THC) Analyst: _ Ga
+Assay Result Sample Neg.OD Cutoff Cutoff Test Test
+OD OD (ng/mL) Date Time
+
+THC (THC-COOH) blood POS 0.700 0.993 0.766 10.000 1/9/2020 2:11:31 P
+
+--- Page 17 ---
+DESPP Toxicology, State of CT
+ELISA-01: Screening Report
+
+Sample ID: POS 2 (BUP) Analyst:
+Assay Result Sample Neg.OD Cutoff Cutoff Test Test
+OD OD (ng/mL) Date Time
+
+Buprenorphine blood POS 0.151 0.863 0.441 — 1.000 1/9/2020 2:32:36 P
+
+--- Page 18 ---
+DESPP Toxicology, State of CT
+ELISA-01: Screening Report
+
+Sample ID: POS 3 (THC) Analyst: Bo
+Assay Result Sample Neg.OD Cutoff Cutoff Test Test
+OD OD (ng/mL) Date Time
+
+THC (THC-COOH) blood POS 0.248 0.993 0.766 10.000 1/9/2020 2:11:31 P

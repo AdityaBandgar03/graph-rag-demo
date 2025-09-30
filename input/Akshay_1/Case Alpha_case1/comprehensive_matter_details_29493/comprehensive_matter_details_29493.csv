@@ -1,0 +1,173 @@
+---
+### CATEGORY: Negligence
+
+Negligence-Liability Description,Linked Documents,Property Damage Details,Bodily Injury,Date of Incidence,Matter ID,Is Deleted
+Synopsis : Hit by a car and killed unfortunately 123,,Property damage description 123,,12/24/2019,29493,False
+
+
+---
+### CATEGORY: Medical Bills
+
+Total Bill Amount,Total Adjustment,Total Payment,Total Outstanding,Total Incurred,block_index
+542.4,0.0,542.4,0.0,542.4,0
+
+
+
+medical_bill_id,Associated Party,Service Provider,Lien Bill / Verification Status,Discovery Produced / Billing Acc#,Start Date of Service,End Date of Service,Bill Amount,Total Adjustment,Total Payment,Outstanding Amount,Date Requested,Date Received,Date Exported,Payment Details,Documents IDs,block_index
+30009,James Skaarva,Bethany Volunteer Firemens Association,,-,,,0.0,0.0,0,0.0,,,,,,0
+30010,James Skaarva,BH Care,,-,,,0.0,0.0,0,0.0,,,,,,0
+30011,James Skaarva,BH Care,,-,,,542.4,0.0,542.4,0.0,,,,"""[{""""Paid By"""": """"Client-Self"""", """"Type"""": """"Client-Self"""", """"Amt.Type"""": """"Payment"""", """"Amount"""": 542.4, """"Date Paid"""": """"11/15/2023"""", """"Check#"""": """"-""""}]""",357850;357851,0
+
+
+
+Paid By,Type,Amt.Type,Amount,Date Paid,Check#,medical_bill_id,Service Provider,block_index
+Client-Self,Client-Self,Payment,542.4,11/15/2023,-,30011,BH Care,0
+
+
+---
+### CATEGORY: Liens
+
+Total Liens Bill Amount,Total Liens Adjustment,Total Liens Payment,Total Liens Outstanding,block_index
+86812.38,3994.57,1350.0,81467.81,0
+
+
+
+lien_id,Associated Party,Lien Type,Final Lien,Lien Holder,Claim Number,Insurance Provider,Lien Adjuster,Bill Amount,Adjustment,Total Payment,Outstanding Amount,Date Created,Last Updated,Date Exported,Documents IDs,block_index
+24840,Kelley Skaarva,-,-,Stor-Away Storage,,,,8914.17,914.17,0,8000.0,07/04/2025,09/10/2025,,357841,0
+24841,Kelley Skaarva,-,-,Garden Homes Management Corporation,,,,17410.85,0.0,0,17410.85,07/04/2025,09/10/2025,,357843;357844,0
+24842,Kelley Skaarva,-,-,Alderson-Ford Funeral Homes Inc,,,,5895.0,0.0,1350.0,4545.0,07/04/2025,07/04/2025,,,0
+24843,Kelley Skaarva,-,-,Department of Administrative Services,,,,1350.0,1350.0,0,0.0,07/04/2025,07/04/2025,,,0
+24844,Kelley Skaarva,-,-,Bethany Town Hall,,,,2616.96,0.0,0,2616.96,07/04/2025,07/04/2025,,,0
+24845,Kelley Skaarva,-,-,Momentum Funding,,,,0.0,0.0,0,0.0,07/04/2025,07/04/2025,,,0
+24846,Kelley Skaarva,-,-,"Oasis Legal Finance, LLC.",,,,46730.4,1730.4,0,45000.0,07/04/2025,07/04/2025,,,0
+24847,Kelley Skaarva,-,-,"Oasis Legal Finance, LLC.",,,,0.0,0.0,0,0.0,07/04/2025,07/04/2025,,,0
+24848,Kelley Skaarva,-,-,"Oasis Legal Finance, LLC.",,,,0.0,0.0,0,0.0,07/04/2025,07/04/2025,,,0
+24849,Kelley Skaarva,-,-,Hershman Legal Group,,,,3895.0,0.0,0,3895.0,07/04/2025,07/04/2025,,,0
+
+
+---
+### CATEGORY: Insurance
+
+insurance_id,Insurance Provider,Insured Party,Associated Party,"Policy#, Claim#","Type, Policy Source",Eff. date,Exp. date,Policy Limit,Liability,Policy Exhausted,Adjuster Name,Documents IDs
+33956,NGM Insurance Company,Henry Sarbieski,,B1T6564N B1T6564N-01,BI,,,1000000.0,,,Janet Leroux,
+33957,GEICO,James Skaarva,,6009243457,UI/UIM,,,,,,,357842
+33958,Medicare,James Skaarva,,2PY0-HY9-QT12,Health,,,,,,,
+33959,Constitution State Services,City of Bethany,,20200037,BI,,,,,,,
+
+
+---
+### CATEGORY: Medical Info
+
+medical_information_id,Associated Party,Physician,Service Provider,Treatment Type,Treatment Status,Date Requested,Date Received,Start Date of Service,End Date of Service,Memo,Documents IDs,block_index
+38073,,,State Of Connecticut Medical Examiners Office,,,02/07/2020,06/19/2020,,,"""Type of Record : Med Record"
+Ordered By : YEISEL
+"Method : Fax""",357852;357853,0
+38074,,,Bethany Volunteer Firemens Association,,,02/07/2020,02/26/2020,12/24/2019,12/24/2019,"""Type of Record : Med Record"
+Ordered By : YEISEL
+Method : Fax
+"Findings : 12/24 EMD dispatched male victim struck by MV with plow. vehicle traveling 50mph. Patient surround by very large pool of blood. Internal organs separated from pt threw abdomen. Pronounced deceased at 5:04pm.""",,0
+38075,,,BH Care,,,03/16/2020,03/26/2020,01/28/2020,03/02/2020,"""Type of Record : Med Record"
+Findings : 1/28 Kelley said her husband was walking outside her home on 12/24/2019, when he was hut by a snow plow and killed. She said she has had elevated anxiety, panic attaks and insomia since it happened. She is also extremely exhausted and crying alot. She is trying to be strong for her son aged 25, who was hoe at the time of the accident. 
+
+"3/2 My husband was killed Christmas eve and I have been having panic attacks since then. She endorses anxiety and panic and also fatigue, insomia, overthinking, crying spells and loss of appetitie resulting in 25lbs weight loss .""",,0
+
+
+---
+### CATEGORY: Settlement Negotiations
+
+Negotiation ID,Defendant,Insurance Provider,Insurance Type,Adjuster,Defendant Attorney,Status,Demand,Demand Date,Offer,Offer Date,Memo,Policy Limit,Claim Number,Plaintiff
+852,Henry Sarbieski,NGM Insurance Company,BI,Janet Leroux,,,,,995000,08/02/2022,"""Date : 08/02/2022"
+Times : 18:11:52
+Kind : Offer of Compromise
+Amount : 995000
+Minimum : 500000
+Maximum : 600000
+"Statff : AUTUMN""",1000000.0,B1T6564N-01,Kelley Skaarva
+853,Henry Sarbieski,NGM Insurance Company,BI,Janet Leroux,,,,,250000,11/13/2023,"""Date : 11/13/2023"
+Times : 14:16:56
+Kind : Offer of Compromise
+Amount : 250000
+Minimum : 500000
+Maximum : 600000
+Statff : AUTUMN
+"Notes : defendants offer of compromise""",1000000.0,B1T6564N-01,Kelley Skaarva
+854,Henry Sarbieski,NGM Insurance Company,BI,Janet Leroux,,,,,575000,02/20/2024,"""Date : 02/20/2024"
+Times : 17:12:32
+Kind : Offer
+Amount : 575000
+Minimum : 500000
+Maximum : 600000
+"Statff : AUTUMN""",1000000.0,B1T6564N-01,Kelley Skaarva
+855,Henry Sarbieski,NGM Insurance Company,BI,Janet Leroux,,,1500000,06/19/2020,,,"""Date : 06/19/2020"
+Times : 13:25:28
+Kind : Demand
+Amount : 1500000
+Minimum : 500000
+Maximum : 600000
+"Statff : YEISEL""",1000000.0,B1T6564N-01,Kelley Skaarva
+856,Henry Sarbieski,NGM Insurance Company,BI,Janet Leroux,,,,,,,"""Date : 02/21/2024"
+Times : 11:40:19
+Kind : Settled
+Amount : 575000
+Minimum : 500000
+Maximum : 600000
+"Statff : AUTUMN""",1000000.0,B1T6564N-01,Kelley Skaarva
+864,,,,,,Accepted,12345,09/09/2025,123456,09/09/2025,xyz api check,,,Kelley Skaarva
+
+
+---
+### CATEGORY: Bodily Injuries
+
+Plaintiff Name,Bodily Injury,Prior Injury,Surgery,block_index
+Kelley Skaarva,seems to have a headache,,False,0
+James Skaarva,,,False,0
+
+
+---
+### CATEGORY: Final Settlement
+
+Settlement Date,Settlement Amount,Total Paid,Date Release Sent To Client,Date Release Sent To Insurance,Settlement Breakdown,Outstanding,block_index
+02/21/2024,575001,377583.0,09/10/2025,09/09/2025,"""Value Code : SETTLE"
+Provider : NGM Insurance Company
+From : 02/21/2024
+To : 02/21/2024
+Total Value : $575,000.00
+"Due : $575,000.00""",197418.0,0
+
+
+
+Payment Date,Check #,Check Due Date,Bank Details,Payer,Payee,Amount Received,Memo,Added By,Added On,Last Updated,Documents IDs,block_index
+09/11/2025,yes,09/16/2025,1234567890,-,-,1000,-,Rohit Rajawat,09/12/2025,09/12/2025,,0
+09/09/2025,yes,09/09/2025,1234567890,-,-,364238,second memo for testing,Rohit Rajawat,09/10/2025,09/10/2025,357848;357849,0
+09/02/2025,yes,09/10/2025,1234567890,-,-,12345,this is the memo for the testing,Rohit Rajawat,09/10/2025,09/10/2025,,0
+
+
+---
+### CATEGORY: expense
+
+Total Expense Amount,Total Paid Amount,Total Outstanding,Expense Count,block_index
+17474.14,11274.26,6199.88,20,0
+
+
+
+expense_id,Expense Type,Associated Party,Expense Name,Service Provider,Disbursable,Disbursement Date,Expense Amount,Paid Amount,Outstanding Amount,Create Date,Created By,Check #,Check Date,Bank Details,Date Exported,Documents IDs,block_index
+26153,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,02/08/2022,3425.35,0.0,3425.35,07/04/2025,Rohit Rajawat,,,,,,0
+26154,Miscellaneous,James Skaarva,Case Expenses,"Cei Smith & Associates, LLC",,12/17/2021,3425.35,3425.35,0.0,07/04/2025,Rohit Rajawat,check #36265,,,,,0
+26155,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,03/05/2024,882.0,0.0,882.0,07/04/2025,Rohit Rajawat,,,,,,0
+26156,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,03/05/2024,930.0,0.0,930.0,07/04/2025,Rohit Rajawat,,,,,,0
+26157,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,03/05/2024,337.53,0.0,337.53,07/04/2025,Rohit Rajawat,,,,,,0
+26158,Miscellaneous,James Skaarva,Case Expenses,William Hartshorn,,02/23/2024,5200.0,5200.0,0.0,07/04/2025,Rohit Rajawat,64776,,,,,0
+26159,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,02/21/2024,250.0,0.0,250.0,07/04/2025,Rohit Rajawat,,,,,,0
+26160,Miscellaneous,James Skaarva,Case Expenses,GEICO,,12/30/2019,124.38,124.38,0.0,07/04/2025,Rohit Rajawat,,,,,,0
+26161,Miscellaneous,James Skaarva,Case Expenses,Lillian Perry,,02/20/2024,930.0,930.0,0.0,07/04/2025,Rohit Rajawat,43381,,,,,0
+26162,Miscellaneous,James Skaarva,Case Expenses,Vincent Dwyer,,02/21/2024,337.53,337.53,0.0,07/04/2025,Rohit Rajawat,43382,,,,,0
+26163,Miscellaneous,James Skaarva,Case Expenses,Jacquelyn Pennacchini,,02/18/2024,882.0,882.0,0.0,07/04/2025,Rohit Rajawat,43383,,,,,0
+26164,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,02/16/2024,200.0,0.0,200.0,07/04/2025,Rohit Rajawat,,,,,,0
+26165,Miscellaneous,James Skaarva,Case Expenses,Jonathan Perkins,,02/10/2024,30.0,30.0,0.0,07/04/2025,Rohit Rajawat,,,,,,0
+26166,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,02/15/2024,30.0,0.0,30.0,07/04/2025,Rohit Rajawat,,,,,,0
+26167,Miscellaneous,James Skaarva,Case Expenses,Perkins & Associates,,02/01/2024,140.0,140.0,0.0,07/04/2025,Rohit Rajawat,,,,,,0
+26168,Miscellaneous,James Skaarva,Due To Firm,Perkins & Associates,,02/15/2024,140.0,0.0,140.0,07/04/2025,Rohit Rajawat,,,,,,0
+26169,Miscellaneous,James Skaarva,Case Expenses,Ben Frosceno,,02/02/2024,200.0,200.0,0.0,07/04/2025,Rohit Rajawat,43243,,,,,0
+26170,Due To Firm,James Skaarva,Due To Firm,Perkins & Associates,,12/09/2021,5.0,0.0,5.0,07/04/2025,Rohit Rajawat,,,,,,0
+26172,Miscellaneous,James Skaarva,Subrogation,"Oasis Legal Finance, LLC.",,,0.0,0.0,0.0,07/04/2025,Rohit Rajawat,,,,,357845,0
+26171,Miscellaneous,James Skaarva,Case Expenses,"Treasurer, State of Connecticut",,12/01/2021,5.0,5.0,0.0,07/04/2025,Rohit Rajawat,check 35634,,,,357846;357847,0

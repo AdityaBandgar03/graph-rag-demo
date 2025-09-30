@@ -1,0 +1,207 @@
+--- Page 1 ---
+Perkins & Associates
+70 Lucy Street
+Woodbridge, Connecticut 06525
+
+February 24, 2020
+
+Re: James Skaarva
+D.O.B. — 08/29/1959
+Date of Service — 12/24/2019
+
+To whom it may concern,
+
+| am confirming receipt of your request. Attached is the run report for your client. Please
+contact our billing company, The Dawson Group, for any billing records. They can be reached at
+telephone number 1-401-572-3120 or fax number 1-401-572-3351
+
+If | can be of any further assistance, please let me know.
+
+Thank you,
+
+Sharon Rieger
+BVAC Treasurer
+
+765 Amity Road / Bethany, Connecticut 06524
+Phone: 203-393-2799 / Fax: 203-393-2909 / BVFDCT.com
+
+--- Page 2 ---
+PRID: 60197754
+
+Service:
+
+Base:
+
+Unit:
+
+Shift:
+
+EMD:
+
+Dispatched As:
+Mass Casualty:
+Vehc. Grid:
+Vehc. Disp. Loc:
+Vehc. Disp. GPS:
+
+Type of Svc:
+Dispatch Priority:
+
+Response Mode:
+
+Mode Descriptors:
+Disposition:
+Amb. Transport Code:
+
+“Instructions
+
+NWPS CMED #:190009
+CAD Secondary ID:
+
+Bethany Volunteer
+Ambulance Corps
+(State ID: C0O08B1)
+Headquarters
+BTY-2LIMA7/804
+(Transport)
+
+24/7/365
+
+Yes, With Pre-Arrival
+
+MVA - motor vehicle
+accident
+
+Not Known
+
+Bethany
+
+bethany
+41.441958,-72.990559
+Scene Unscheduled
+Priority 1 - BLS
+Emergent (Immediate
+Response)
+
+Lights and Sirens
+Dead at Scene
+Initial Trip
+
+- FDMVAINJ
+
+9139
+1900111352
+
+Date:
+Team:
+Crew 1:
+
+Crew 2:
+
+Crew 3:
+
+Crew 4:
+
+Transport Mode:
+CMS Service Level:
+
+cFs #:1900111352
+
+December 24, 2019
+
+BLS
+
+Primary Caregiver - Scene
+Hunt, Thomas
+
+EMT-B
+
+Other Caregiver - Scene
+Kirschbaum, Steven
+
+EMT-B
+
+Other Caregiver - Scene
+Cogill, Richard
+
+EMT-B
+
+Driver/Pilot - Response
+Saslafsky, Stu
+
+EMT-B
+Not Applicable
+BLS
+
+Location:01070 AMITY RD (CATI) Receiving:
+01070 AMITY RD (CATI)
+BETHANY, CT 06524
+New Haven County
+Requester: SULLIVAN, ANNA
+Scene Grid:Bethany
+Ref. GPS:41.4614605526, -72.9944253466
+
+Last Name: Skaarva First: james
+. Received:
+Address: 1070 Amity Rd #52 ;
+. Dispatch:
+City: Bethany (Town of) sT:CT Rancnen:
+Zip:06524
+At Ref:
+County: New Haven
+Leave Ref:
+DOB: 08/29/1959 SSN: 103-52-7729 Available:
+Age: 60y Sex: M Weight:
+Height:
+
+Subscriber: No Consent Signed: No
+
+KeyHIE Consent: Default: Share excluding
+sensitive data
+
+pcs / Medical Necessity Signed: No
+
+Billing Information:
+None Given
+
+Description: Curbside of main road. Dry, Light traffic.
+First Agency Unit on Scene?: Yes
+
+i.
+
+Connecticut State Police - Troop I
+
+Fire Number: 1900007362
+
+Num. Patients On Scene:
+Other EMS:
+
+Other Agencies: Fire
+
+Pedestrian struck by motor vehicle
+
+s belived
+
+Bethany EMS dispatched to male victim struck by motor vehicle with plow. It i
+pt. was walking across the road when he was stuck. Vehicle believed to be traveling
+
+--- Page 3 ---
+about 50mph. Upon arrival found patient laying prone on side of the road partially on
+the curb. patient had obvious evisceration and was surrounded by a very large quantity
+of blood. Internal organs separated from pt. threw abdomen. No pulse was present. Lt.
+Kirschbaum contacted Yale Medical Control. Yale Dr. Leah Manchester pronounced patient
+deceased at 5:04pm. Medic cancelled. demographics obtained from CSP. Patient covered
+with sheet. Scene turned over to Connecticut State Police.
+
+Loss of Consciousness: No
+
+Chemically Paralyzed: No
+
+Reason for Encounter: Not Known
+
+Drugs/Alcohol?: Unknown
+
+Assessment
+
+CrewID Comment
+12/31/2019 10:05 EST Thomas Hunt Chart is complete, Signed, and Submitted

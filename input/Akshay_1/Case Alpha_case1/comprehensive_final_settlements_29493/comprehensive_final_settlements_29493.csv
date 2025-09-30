@@ -1,0 +1,17 @@
+# Final Settlement Payments
+
+## Summary
+Settlement Date,Settlement Amount,Total Paid,Date Release Sent To Client,Date Release Sent To Insurance,Settlement Breakdown,Outstanding
+02/21/2024,575001,377583.0,09/10/2025,09/09/2025,"Value Code : SETTLE
+Provider : NGM Insurance Company
+From : 02/21/2024
+To : 02/21/2024
+Total Value : $575,000.00
+Due : $575,000.00",197418.0
+
+## Records
+Payment Date,Check #,Check Due Date,Bank Details,Payer,Payee,Amount Received,Memo,Added By,Added On,Last Updated,Documents IDs
+09/11/2025,yes,09/16/2025,1234567890,-,-,1000,-,Rohit Rajawat,09/12/2025,09/12/2025,[]
+09/09/2025,yes,09/09/2025,1234567890,-,-,364238,second memo for testing,Rohit Rajawat,09/10/2025,09/10/2025,"[357848, 357849]"
+09/02/2025,yes,09/10/2025,1234567890,-,-,12345,this is the memo for the testing,Rohit Rajawat,09/10/2025,09/10/2025,[]
+

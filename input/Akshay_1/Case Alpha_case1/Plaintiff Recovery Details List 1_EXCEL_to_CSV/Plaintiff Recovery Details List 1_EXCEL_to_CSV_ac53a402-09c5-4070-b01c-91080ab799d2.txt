@@ -1,0 +1,28 @@
+Plaintiff_Recovery_Details,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6
+
+09/10/2025,,,,,,
+
+Matter Name,"Skaarva , Mr. James",,,,,
+
+Settlement Date,02/21/2024,,,,,
+
+Settlement Amount,575001,,,,,
+
+Settlement Breakdown,"Value Code : SETTLE
+Provider : NGM Insurance Company
+From : 02/21/2024
+To : 02/21/2024
+Total Value : $575,000.00
+Due : $575,000.00",,,,,
+
+Date Release Client,09/10/2025,,,,,
+
+Date Release Insurance,09/09/2025,,,,,
+
+Total Paid ($),376583,,,,,
+
+Outstanding Amount ($),198418,,,,,
+
+,A maximum of 10000  records are exported,,,,,
+
+,Plaintiff Name,Recovery Amount,Retainer Date,Reatiner #,Closing Statement Date,Closing Statement #

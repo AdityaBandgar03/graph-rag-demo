@@ -1,0 +1,31 @@
+Sanders, Gale & Russell INVOICE
+A Division0f Morgillo &Flynn
+555Long WharfDrive-1st Floor Invoice Number: 97333
+New Haven,CT 06511 Invoice Date: Feb 27, 2023
+USA Page: 1
+Voice: 1-203-624-4157 Duplicate
+Fax: 1-203-624-4462
+BillTo: Ship to:
+Perkins& Associates Jonathan Perkins
+30 Lucy Street 30 Lucy Street
+Woodbridge, CT 06525 Woodbridge, CT 06525
+CustomerID CustomerPO PaymentTerms
+Perkins& Assoc-3 Net 30 Days
+Sales RepID Shipping Method Ship Date Due Date
+US Mail 3/29/23
+Quantity Description UnitPrice Amount
+SKAARVAV SARBIESKI
+FEBRUARY 8, 2023
+DEPOSITION OF HENRY SARBIESKI
+150.00 ORIG& I COPY 4.25 637.50
+1.00 JURAT PREPARATION 15.00 15.00
+1.00 ATTENDANCE 125.00 125.00
+1.00 SHIPPING &HANDLING 15.00 15.00
+-----------------------------------------------
+TAXID06-1332236
+Subtotal 792.50
+SalesTax 50.32
+Total Invoice Amount 842.82
+Payment/Credit Applied
+TOTAL 842.82
+Weare pleased to acceptpaymentbycheck or credit card.

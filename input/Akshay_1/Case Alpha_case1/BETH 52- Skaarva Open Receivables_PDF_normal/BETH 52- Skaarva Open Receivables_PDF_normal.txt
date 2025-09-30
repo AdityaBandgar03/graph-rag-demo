@@ -1,0 +1,64 @@
+Open Receivables
+Tenant: Kelley Skaarva
+Unit: 52
+Date Reference # Description Original Paid Due
+06/01/21 Rent Charge 490.00 104.15 385.85
+07/01/21 Rent Charge 490.00 0.00 490.00
+08/01/21 Rent Charge 490.00 0.00 490.00
+09/01/21 Rent Charge 490.00 0.00 490.00
+10/01/21 Rent Charge 490.00 0.00 490.00
+11/01/21 Rent Charge 490.00 0.00 490.00
+12/01/21 Rent Charge 490.00 0.00 490.00
+01/01/22 Rent Charge 505.00 0.00 505.00
+02/01/22 Rent Charge 505.00 0.00 505.00
+03/01/22 Rent Charge 505.00 0.00 505.00
+04/01/22 Rent Charge 505.00 0.00 505.00
+05/01/22 Rent Charge 505.00 0.00 505.00
+06/01/22 Rent Charge 505.00 0.00 505.00
+07/01/22 Rent Charge 505.00 0.00 505.00
+08/01/22 Rent Charge 505.00 0.00 505.00
+09/01/22 Rent Charge 505.00 0.00 505.00
+10/01/22 Rent Charge 505.00 0.00 505.00
+10/01/22 Oil Tank (Protection Plan) 10.00 0.00 10.00
+11/01/22 Rent Charge 505.00 0.00 505.00
+11/01/22 Oil Tank (Protection Plan) 10.00 0.00 10.00
+12/01/22 Rent Charge 505.00 0.00 505.00
+12/01/22 Oil Tank (Protection Plan) 10.00 0.00 10.00
+01/01/23 Rent Charge 520.00 0.00 520.00
+01/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+02/01/23 Rent Charge 520.00 0.00 520.00
+02/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+03/01/23 Rent Charge 520.00 0.00 520.00
+03/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+04/01/23 Rent Charge 520.00 0.00 520.00
+04/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+05/01/23 Rent Charge 520.00 0.00 520.00
+05/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+06/01/23 Rent Charge 520.00 0.00 520.00
+06/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+07/01/23 Rent Charge 520.00 0.00 520.00
+07/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+08/01/23 Rent Charge 520.00 0.00 520.00
+08/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+09/01/23 Rent Charge 520.00 0.00 520.00
+09/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+10/01/23 Rent Charge 520.00 0.00 520.00
+10/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+11/01/23 Rent Charge 520.00 0.00 520.00
+11/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+12/01/23 Rent Charge 520.00 0.00 520.00
+12/01/23 Oil Tank (Protection Plan) 10.00 0.00 10.00
+01/01/24 Rent Charge 535.00 0.00 535.00
+01/01/24 Oil Tank (Protection Plan) 10.00 0.00 10.00
+02/01/24 Rent Charge 535.00 0.00 535.00
+02/01/24 Oil Tank (Protection Plan) 10.00 0.00 10.00
+03/01/24 Rent Charge 535.00 0.00 535.00
+03/01/24 Oil Tank (Protection Plan) 10.00 0.00 10.00
+04/01/24 Rent Charge 535.00 0.00 535.00
+04/01/24 Oil Tank (Protection Plan) 10.00 0.00 10.00
+05/01/24 Rent Charge 535.00 0.00 535.00
+05/01/24 Oil Tank (Protection Plan) 10.00 0.00 10.00
+Open Receivables 05/08/24 12:18 PM Page 1 of2 rentmanager.com - property management systems rev.12.1075
+Date Reference # Description Original Paid Due
+18,605.00 104.15 18,500.85
+Open Receivables 05/08/24 12:18 PM Page 2 of2 rentmanager.com - property management systems rev.12.1075

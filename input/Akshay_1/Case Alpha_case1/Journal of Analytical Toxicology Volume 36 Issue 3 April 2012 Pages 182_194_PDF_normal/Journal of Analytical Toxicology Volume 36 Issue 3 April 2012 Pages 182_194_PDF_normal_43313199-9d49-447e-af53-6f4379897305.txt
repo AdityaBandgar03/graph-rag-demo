@@ -1,0 +1,894 @@
+JournalofAnalyticalToxicology2012;36:182–194
+doi:10.1093/jat/bks005 Article
+Fentanyl: Toxic or Therapeutic? Postmortem and Antemortem Blood Concentrations After
+Transdermal Fentanyl Application
+HilkeAndresen*,AnnemarieGullans,MicheleVeselinovic,SvenAnders,AchimSchmoldt,StefanieIwersen-Bergmannand
+AlexanderMueller
+UniversityMedicalCenterHamburg-Eppendorf,InstituteofLegalMedicine,Toxicology,Hamburg,Germany
+*Authortowhomcorrespondenceshouldbeaddressed.Email:h.andresen@uke.uni-hamburg.de
+Inforensictoxicology,severalfatalintoxicationswithfentanylhave serum determined in vivo (5). In addition to information
+occurredintherecentpast,buttherearerarediscussionsinthelit- aboutthepharmacokinetics,datadescribingpostmortemblood
+erature of postmortem fentanyl blood concentrations subsequent to concentrations that can be expected following appropriate
+lethal and non lethal applications. To study this problem, we ana- therapeuticuseareofgreatvalueinforensictoxicology(6).
+lyzed postmortem blood concentrations (vena femoralis) of 118 Numerous publications present fentanyl concentrations
+cases with therapeutic use of fentanyl and compared them with determined in postmortem blood or in other specimens in
+serumlevelsof27livingpersonsaftertherapeuticadministrationof cases of fatal intoxications. Forcases with transdermal fentanyl
+fentanyl patches (Durogesic). Basically, blood concentrations in patch application, interpretation of these data is difficult
+postmortem specimens cannot be directly compared with in vivo because in many published cases of fatal or non-fatal intoxica-
+serum levels: in our study, we observed that postmortem fentanyl tions with fentanyl, the persons self-administered or were
+bloodconcentrationswereonaverageuptonine timeshigherthan given fentanyl in non-transdermal modes of application, i.e.,
+in vivo serum levels at the same dose. These differences could be intravenously, orally/transmucosally, rectally or by inhalation
+explained by postmortem redistribution, but they were higher than (4, 7–11). In some cases of dermal application, the patch was
+expected on the basis of the physical and chemical properties of defective (12), or the rate of absorption was increased by heat
+fentanylalone.Thespecialpharmacokinetics ofthedrugafterlong (13, 14). Very often, the administered route or dose was not
+term transdermal application seem to playan important role in this known or specified (15–17), and in cases of known doses, the
+phenomenon. In addition, there was no clear correlation between concentrations of fentanyl in the specimens were not deter-
+transdermal fentanyl dose and blood or serum concentrations, mined (10, 12). In 2004, when this study began, the post-
+either antemortem or postmortem. Our study provides extensive mortem cases that were presented in the literature often did
+data for postmortem peripheral blood concentrations after thera- not include measurement of drug concentrations. For this
+peutic non-fatal fentanyl patch application and demonstrates once reason, the authors carried out a study to determine post-
+more that in forensic toxicology, blood concentrations must be hol- mortemfentanylconcentrationsinperipheralbloodsamplesof
+isticallyinterpretedwithrespecttoallaspectsofacase. patients who received fentanyl patches according to a doctor’s
+prescription and in which the cause of death was considered
+unrelated to fentanyl. Additionally, in vivo serum fentanyl con-
+Introduction centrations were determined in a smaller group of patients
+who received an intensive pain treatment. The aim was to
+Fentanyl is a synthetic opioid that is frequently used clinically
+create a substantiated database with concentrations of fentanyl
+forthemanagementofchronicpain,becauseitisveryeffective
+in postmortem specimens in relation to the transdermal dose
+and the application as a transdermal therapeutic system (TTS)
+tosupportaninterpretationofforensicfentanylcases.
+iseasytocontrol.
+Due to the high potency of fentanyl, typical adverse reac-
+tions, specifically sedation and respiratory depression, can
+MaterialsandMethods
+occur and lead to severe intoxication or death. Adverse symp-
+toms often appear in cases of overdoses, at the beginning of a Subjectsandstudydesign
+fentanyltherapywithpatientswhodonothavesufficienttoler- With approval from the Regional Ethics Committee, deceased
+ance,orincasesofmultipledrugintoxications. persons at the Institute of Legal Medicine, Hamburg, or at the
+Apart from accidental intoxications and fentanyl overdoses crematorium in O¨ jendorf, Germany, were examined for inclu-
+after intravenous (IV) misuse (1), the abuse of fentanyl in sion in our study. If one or more fentanyl patches were found
+patch form has increased in recent years (2, 3). As a result of on the body during the postmortem examination before crema-
+the implementation of the dermal fentanyl patch, the number tion, and death was considered to be unrelated to fentanyl in-
+ofpeoplewhohaveaccesstothissubstancehasincreased(4). toxication or overdose, the basic requirements for inclusion in
+In forensic toxicology, postmortem fentanyl concentrations our study were met. After the relatives were informed of the
+often have to be interpreted with respect to a possible intoxi- study and had given their written informed consent, samples
+cation. In many of these cases, one or more patches were were taken. Cause and manner of death were verified twice: by
+foundonthecorpse,buttherewasnofurtherinformationcon- thefirstphysicianwhocertifiedthedeathand,additionally,bya
+cerningprescriptionhistory. coronerduringthesecondpostmortemexaminationbeforecre-
+Postmortem concentrations of drugs, primarily in heart mation. Based on the medical history and preexisting diseases,
+blood samples, but also in samples of peripheral blood, cannot no suspicion of a non-natural death occurred and therefore no
+be directly compared with therapeutic concentrations in autopsywascarriedoutonthesubjectsincludedinthisstudy.
+#TheAuthor[2012].PublishedbyOxfordUniversityPress.Allrightsreserved.ForPermissions,pleaseemail:journals.permissions@oup.com
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+To get additional information about the case history of the
+TableI
+person, medications and underlying disease, the family doctor PostmortemRoutineCaseswithFatalFentanylIntoxications
+or the hospital where the subject died was contacted. The
+Case Age Gender Peripheral Fentanyl Causeof Othertoxicological
+credibility of patch dose found at the time of postmortem
+bloodfentanyl dose death findings(mg/L)
+examination was corroborated by the medical history or the conc.(mg/L) (mg/h)
+hospitalrecord.
+148 71 m 45.0 200 Mixeddrug 0.7Tramadol,
+Patients from the Center for Anaesthesiology and Intensive intoxication 0.5amitriptyline,
+Care Medicine (DepartmentofAnaesthesiology)andthe Center 0.1tetrazepam
+149 63 m 42.6 400 Mixeddrug 5.8Tramadol
+for Oncology (Department of Radiotherapy and Radio- intoxication
+Oncology)attheUniversityMedicalCenterHamburg-Eppendorf 150 67 m 65.7 700 Fentanyl 0.03Morphine
+intoxication
+were included in our study if they received fentanyl TTS for at
+151 60 f 127.0 1000 Fentanyl 0.2
+leastoneweekbeforesampling.Thelivingsubjectsweredirectly intoxication Diphenhydramine
+informedandgavetheirwrittenconsent.
+All patients were treated with the membrane patch system
+(DurogesicTTS)fromJanssen,Neuss,Germany(dosesfrom12.5
+to 100mg/h per patch are available). The matrix patch system TableII
+(SMAT) was placed on the market after the study was termi- PostmortemRoutineCaseswithTherapeuticFentanylApplication
+nated. According to the manufacturer, the rate of fentanyl ab-
+Case Age Gender Peripheralblood Fentanyl Causeofdeath Other
+sorption(mgperhour)isidenticalinbothtransdermalsystems. fentanylconc. dose toxicological
+(mg/L) (mg/h) findings(mg/L)
+152 88 f 1.9 75 Cancer n.d.*
+Sampling 153 66 f 13.4 100 Cardio-vascular Metoclopramide
+failure (trace)
+In the cases of deceased persons, peripheral blood samples 154 49 f 2.8 100 Cardio-vascular n.d.
+were taken using a syringe that was inserted into the femoral failure
+155 87 m 8.8 150 Nointoxication n.d.
+vein following anatomic dissection and visual localization of
+156 38 f 2.6 150 Mixeddrug 0.24Morphine,
+the vessel. The vein below the point of needle entry was mas- intoxication 92g/dLethanol
+saged to facilitate blood collection. Postmortem samples were 157 f 11.0(heartblood) 200 Nointoxication 0.05Morphine
+analyzed from whole blood samples. This was because in most
+*n.d.:notdetected.
+of the postmortem cases, no serum could be obtained at the
+timeofsampling.Postmortemspecimenswerestoredat –208C
+withoutpreservativesuntilanalysis. were obtained from Merck Schuchard (Hohenbrunn,
+The sera of living patients were taken after a minimum of Germany). Buffer (pH 7.5) for sample extraction was prepared
+24h after the application of a new patch and were stored by aqueous dilution (1þ3 v/v) of saturated aqueous
+withoutpreservationat4–88Cuntilanalysis. K HPO -solution. Solvents and chemicals for liquid chromatog-
+2 4
+raphy–mass spectrometry (LC–MS) analysis were of specified
+LC–MS-grade. Methanol, water, acetonitrile and formic acid
+Controlsamples (Chromasolv) were purchased from Fluka (Munich, Germany).
+Blank serum for quality controls and calibration curves was Fentanyl and d5-fentanyl 0.1mg/mL in methanol were
+purchasedfromtheDepartmentofTransfusionMedicineatthe obtainedfromCerilliant (RoundRock,TX).
+University Medical Center Hamburg-Eppendorf for the deter-
+minationoffentanylinthelivingcases.
+For quality controls and calibration curves for postmortem Samplepreparation
+fentanyl analysis, peripheral blood samples from previous la- An aliquot of 0.5mL of the sample (blood/serum) was spiked
+boratorycaseswereused,inwhichfentanyladministrationwas
+with5ngd5-fentanyl(finalconcentration10ng/mL).Aftervig-
+excluded by the case history and in which testing determined
+orous mixing, the sample was incubated for 15min at room
+anegativefentanylconcentration.
+temperature. Liquid–liquid extraction followed after addition
+of 0.25mL buffer (pH 7.5) and 1.0mL 1-chlorbutane. The
+samples were rotated for 30min, centrifuged (13,000g, 5min)
+Selectedpostmortemroutinecases
+and the supernatants were removed and evaporated under a
+Weselectedsomeofourroutinecasesthatwereconsideredto
+gentle stream of nitrogen at 408C. The extracts were reconsti-
+befentanylintoxications(TableI)andcaseswithfentanylcon-
+tutedin0.2mLofmobilephaseAandanalyzedbyLC–MS.
+centrations that were considered to be therapeutic doses
+(Table II) to compare them with results of the studyand cases
+intheliterature.Intheseroutinecases,autopsyandfulltoxico-
+logicalanalysishadbeenperformed. Liquidchromatography-massspectrometry
+The HPLC consisted of a Finnigan Surveyor quaternary LC
+pump connected to a 3mm Waters Atlantis dc18, 20(cid:2)2.1mm
+Chemicalsandreagents analytical column. Injections were performed by a Thermo
+All solvents and reagents for sample preparation were of AS3000 auto sampler fitted with a 5mL injection loop. The
+quality for analysis (p.a.). K HPO p.a. and 1-chlorbutane p.a. flow rate of the mobile phase was 0.5mL/min and the linear
+2 4
+Fentanyl:ToxicorTherapeutic?PostmortemandAntemortemBloodConcentrationsAfterTransdermalFentanylApplication 183
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+gradient wasas follows:0–1min100%A, 1–3min100 %Ato Postmortemsamples
+100 % B, 3–6min 100% B and 9–12min 100% A. The mobile
+phases consisted of water, acetonitrile and formic acid (eluent Subjects
+A90:10:0.1;eluentB10:90:0.1). Fifty male and 69 female patients were included in our study
+The Finnigan LCQ duo mass spectrometer operated in elec- (n¼119). The age of the subjects was 38 to 100 years, the
+trospray ionization positive mode (þ4.5kV) with the heated mean was 78 years, and the median was 81 years (38% patients
+capillaryat2658C/30V,sheathgas45arbitraryunits,auxgas5 were between 60 and 79 years old; 54% between 80 and 100
+arbitrary units. All parameters were adjusted to achieve years). In 63% of all patients, fentanyl had been prescribed for
+maximum signal intensity using post-column-infusion of fen- oncological pain control. Total doses of fentanyl patches ranged
+tanyl (5ng/min) and the automatic tuning procedure inte- from 25mg/h (24.5%), 50mg/h (38.1%), 75mg/h (13.6%) and
+grated in the device’s operating system. Data acquisition 100mg/h (11.9 %) up to .100mg/h (11.9%). In two cases,
+included alternating isolation of precursor ions m/z 337 there were patches on the bodies that were cut to halve the
+([MþH]þ fentanyl), m/z 342 ([MþH]þ d5-fentanyl) and dose (Case 59: one and one half 100mg/h patches were taken
+subsequent scanning of all corresponding fragment ions (m/z initiallyasthe dose 150; Case 90: one half patch with100mg/h
+100–400) produced by collision-induced dissociation (relative was taken initially as the dose 50mg/h); later, both cases were
+collision energy¼50%) inside the ion trap mass analyzer. The excluded from further calculations. The time of death to the
+most intense fragment ion was observed at m/z 188 for both timeofspecimencollection(postmorteminterval) rangedfrom
+fentanyl and d5-fentanyl and was used for quantification. one to 41 days. The physique of the persons was classified in a
+Calibrationwas performed by linear regression analysis of area- semi-quantitativemannerascachectic,normalandobese,which
+ratio(fentanyl/d5-fentanyl)tocalibratorconcentration. were represented in 27.1, 49.2 and 23.7% of the cases, respect-
+ively (Table III). Becausewe were not able toweigh the bodies
+at the crematory, corpses with very little subcutaneous adipose
+Validation tissue and an abdominal wall that was lower than the level of
+The analytical method was validated according to the guide- the thorax when lying on the back were classified as cachectic.
+lines of the Society of Toxicological and Forensic Chemistry Corpseswiththeabdominalwallonacomparableheighttothe
+(18). The calibration curves (1.0, 2.5, 5.0, 7.5, 10.0, 12.5 and thorax were considered to be normal, while an abdominal wall
+15.0mg/L)were fittedtoalinearregression function;inter-day that protruded above the level of the thorax and contained a
+and intra-day imprecision was less than +15% (samples in du- substantialincreaseinabdominalfatwasclassifiedasobese.
+plicate for eight days). Limit of quantification (LOQ) was
+1.0mg/L, limit of detection (LOD) was 0.9mg/L. The analytical
+Fentanylconcentrationspostmortem
+recovery of fentanyl was determined at two different concen-
+The fentanyl peripheral blood concentrations ranged from 1.1
+trationsandyielded84.6%for2.5mg/Land 93.7%for10.0mg/L,
+to 78.6mg/L; the mean was 9.1mg/L, and the median was
+respectively. Samples with fentanyl concentrations exceeding
+5.6mg/L. In 14 cases, the fentanyl concentration was below
+15mg/L were stored and reanalyzed in a batch using an
+LOD (11.9 %); in 44 cases, blood concentrations were up to
+extendedcalibrationcurve(10,25,50,75and100mg/L).
+5mg/L(37.3%). In36 ofourpostmortemcases,theconcentra-
+tions were between 5 and 10mg/L (30.5%), and in 20.3% (n¼
+24), concentrations above 10mg/L were measured (Table III).
+Stability In one case (Case 36), the material was not sufficient; there-
+Long-term stability for three months was tested with quality fore, a fentanyl measurement could not be done. One of the
+controls at two different concentrations (5 and 10mg/L). patients (Case 113) was retrospectively excluded from our
+Controls were stored in aliquots at 4–88C (as for the in vivo study because a suspicion of fentanyl intoxication arose after
+study samples) and at –208C (as postmortem study samples), further information was gathered and an additional autopsy
+respectively. Fentanyl concentrations were determined in du- wasperformed.
+plicate at three time points: after 14, 28 and 90 days. All study Mean, median, minimum and maximum of fentanyl concen-
+specimenswereanalyzedwithinthreemonths. trations determined in postmortem peripheral blood samples
+for different patch doses, as well as the number of patients for
+each dose group, are displayed in Table IV. Additionally, a 95%
+Statistics confidence interval (95% CI) was calculated for the groups of
+Linear regression and p-values were calculated using Microsoft patientswith25,50,75and100mg/hpatchdoses.
+Excel2010.
+Samplesoflivingpatients
+Results
+Stability Subjects
+Nolossoffentanylconcentrationcouldbeobservedduringthe Ninemaleand18femalepaintherapypatientswereincludedin
+three months of testing. Furthermore, no discrepancy was our study (n¼27). The age of the subjects ranged from 40 to
+detected infentanyl concentrations betweencontrolsstoredat 82 years, the mean was 64 years, and the median was 68 years.
+different temperatures (acceptable variations of concentrations As in the postmortem group, 63% (n¼17) of all patients had
+were +20%ofthetargetconcentration). underlying oncological diseases. Total doses of fentanyl ranged
+184 Andresenetal.
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+TableIII
+FentanylConcentrationsDeterminedinPostmortemPeripheralBloodSamples,theAdministeredDoseofFentanyl(asTTS),DurationofFentanylTherapy,Physique,CauseofDeathandPostmortem
+IntervalDisplayedforEachSubject*
+CaseNo. Fentanyldose(mg/h) Fentanylconc.(mg/L) Durationoftherapy(d) Physique Age Causeofdeath Post-morteminterval(d)
+54 25 ,LOD 0 normal 99 Ventricularfibrillation 16
+91 25 ,LOD 0 cachectic 89 sepsis 9
+11 25 ,LOD n.s. normal 80 suddendeathofunknownorigin 4
+45 25 ,LOD 2 obese 70 melanoma 6
+66 25 ,LOD n.s. normal 79 Renalinsufficiency 14
+80 25 ,LOD 122 normal 82 pneumonia 6
+82 25 ,LOD 3 normal 97 Cardiacinsufficiency 11
+105 25 ,LOD 8 cachectic 90 prostatecarcinoma 20
+117 25 1.14 109 cachectic 68 cervixcarcinoma 12
+95 25 1.3 9 normal 56 Cardiacinsufficiency 5
+28 25 1.9 225 normal 99 Cardiacinsufficiency 16
+71 25 1.93 2 obese 73 gastriccarcinoma 14
+1 25 1.98 n.s. obese 99 cardiacinsufficiency 27
+76 25 2.13 13 cachectic 84 ileus(coloncarcinoma) 7
+118 25 2.46 n.s. obese 83 mammacarcinoma 12
+77 25 2.48 10 normal 88 hypertensivecardiomyopathia 3
+24 25 2.69 n.s. cachectic 86 cardiacinsufficiency 4
+39 25 2.96 8 normal 81 pneumonia,rectumcarcinoma 13
+49 25 3.2 2 obese 90 renalfailure,sepsis 7
+68 25 3.37 n.s. normal 70 mammacarcinoma 2
+22 25 4.28 3 obese 90 cardiacinsufficiency 6
+93 25 5.05 106 cachectic 84 prostatecarcinoma 11
+115 25 5.09 n.s. normal 86 cardiacinsufficiency,pneumonia 4
+108 25 5.56 n.s. normal 81 cardiacinsufficiency 7
+83 25 6.22 n.s. normal 84 ischemiccardiomyopathia 12
+3 25 6.63 263 obese 90 Cardiacarrhythmia 13
+15 25 14.66 30 cachectic 75 bronchialcarcinoma 13
+47 25 25.61 5 cachectic 63 bronchialcarcinoma 4
+25 25 28.43 2 normal 100 ischemiccardiomyopathia 22
+33 50 ,LOD 2 normal 80 cardiacinsfficiency 6
+87 50 ,LOD 0 normal 57 bronchialcarc.,pulmonaryembolism 6
+23 50 ,LOD 0 normal 67 bronchialcarcinoma 41
+112 50 ,LOD 1 normal 90 renalinsufficiency 10
+30 50 1.05 11 normal 83 pneumonia,adenocarcinoma(cup) 10
+13 50 1.06 3 cachectic 82 chroniclymphaticleucaemia 11
+14 50 1.32 42 obese 69 acutemyeloicleucaemia 4
+64 50 1.43 1 normal 62 ileus(coloncarcinoma) 7
+84 50 2.17 n.s. cachectic 89 cardiacinsufficiency 8
+104 50 2.64 176 cachectic 82 bronchialcarcinoma 13
+2 50 2.85 39 normal 41 cerebellaratrophia 15
+78 50 2.87 395 obese 84 Suddencardiacdeath 7
+114 50 2.94 n.s. cachectic 74 rectumcarcinoma 3
+101 50 3.04 n.s. cachectic 69 bronchialcarcinoma 6
+35 50 3.3 141 cachectic 69 urinarybladdercarcinoma 3
+41 50 3.45 1 normal 81 mammacarcinoma 14
+60 50 3.74 953 normal 82 carrdiacinsufficiency 4
+61 50 3.74 1341 normal 76 pneumonia,mammacarcinoma 13
+106 50 3.8 148 normal 81 Suddencardiacdeath 8
+94 50 4.07 13 cachectic 72 urinarybladdercarcinoma 4
+51 50 4.57 n.s. obese 94 Pulmonaryembolism 8
+86 50 4.77 1 normal 92 pulmonaryembolism,pneumonia 15
+90 50 4.94‡ 345 normal 70 cardiacinsufficiency,pneumonia 9
+56 50 5.01 1 cachectic 82 urinarybladdercarcinoma 13
+5 50 5.05 n.s. cachectic 81 renalfailure 1
+58 50 5.25 n.s. cachectic 90 diabeticgangrene 9
+27 50 5.31 38 normal 93 ischemiccardiomyopathia 9
+88 50 5.64 13 obese 73 bronchialcarcinoma 7
+9 50 5.77 31 obese 91 bronchialcarcinoma 11
+6 50 6.07 13 normal 91 metastaticliver,cup 7
+32 50 6.4 26 normal 38 coloncarcinoma 10
+53 50 6.69 n.s. obese 77 cerebralhypoxia 14
+102 50 7.49 n.s. normal 56 bronchialcarcinoma 10
+38 50 7.5 38 normal 49 bronchialcarcinoma 11
+98 50 7.7 7 obesee 95 carcinomaofthebiliaryduct 11
+85 50 8.07 340 cachectic 95 ischemiccardiomyopathia 7
+103 50 8.12 2 cachectic 91 cardiacinsufficiency 10
+97 50 8.35 89 obese 76 coloncarcinoma 11
+50 50 8.63 15 normal 80 glioma 13
+10 50 9.11 523 normal 93 coloncarcinoma,gastriccarcinoma 5
+43 50 9.13 4 obese 70 renalfailure,sepsis 8
+12 50 10.26 880 normal 81 m.parkinson,comaofunknownorigin 4
+17 50 10.32 11 normal 56 bronchialcarcinoma 15
+44 50 13.35 n.s. obese 78 prostatecancer 3
+7 50 19.19 5 cachectic 74 pneumonia,apoplexia 8
+(continued)
+Fentanyl:ToxicorTherapeutic?PostmortemandAntemortemBloodConcentrationsAfterTransdermalFentanylApplication 185
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+TableIII Continued
+CaseNo. Fentanyldose(mg/h) Fentanylconc.(mg/L) Durationoftherapy(d) Physique Age Causeofdeath Post-morteminterval(d)
+72 75 ,LOD 316 obese 82 cardiacinsufficiency 17
+57 75 1.47 1060 cachectic 64 apoplexia 20
+75 75 2.14 2 obese 77 bronchialcarcinoma 13
+21 75 3.57 98 normal 79 ileus,plasmocytoma 8
+29 75 3.73 n.s. normal 75 bronchialcarcinoma 8
+79 75 3.83 63 normal 92 rectumcarcinoma 13
+20 75 5.96 24 normal 69 coloncarcinoma 7
+67 75 6.69 5 obese 86 acutegastrointestinalbleeding 10
+31 75 6.82 329 normal 65 prostatecarcinomaa 12
+62 75 7.61 278 cachectic 69 bronchialcarcinoma 12
+107 75 9.13 62 obese 87 pneumonia,apoplexia 10
+8 75 9.24 6 normal 88 ischemiccardiomyopathia 6
+37 75 9.63 125 normal 84 cholangitis,coloncarcioma 18
+16 75 10.73 155 cachectic 92 pneumonia,cardiacinsufficiency 13
+111 75 15.52 n.s. normal 88 pancreascarcinoma 6
+42 75 20.24 229 normal 72 ileus 8
+18 100 1.76 n.s. normal 62 rectumcarcinoma,pyelonephritis 3
+89 100 2.18 729 cachectic 92 Cardiacinsuff.,rectumcarcinoma 16
+74 100 2.31 260 cachectic 84 Suddencardiacdeath 14
+119 100 4.37 55 cachectic 74 bronchialcarcinoma 11
+69 100 6.17 2 obese 64 livercirrhosis 6
+96 100 7.33 14 obese 68 bronchialcarcinoma 9
+109 100 7.34 335 cachectic 73 Renalinsufficiency 13
+70 100 8.65 171 normal 65 non-hodgkinlymphoma 5
+110 100 8.84 46 normal 85 rectumcarcinoma 11
+92 100 14.36 22 normal 90 coloncarcinoma 18
+4 100 16.96 459 normal 59 squamoushead-necktumor 19
+100 100 26.02 38 obese 92 pancreascarcinoma 7
+48 100 35.63 725 cachectic 60 apoplexia 8
+65 100 39.32 68 normal 80 diabeticgangrene 12
+81 125 ,LOD 330 normal 61 prostatecarcinoma,renalinsufficiency 16
+52 125 1.86 62 obese 83 pneumonia,cardiacinsufficiency 8
+116 125 3.67 42 cachectic 83 rectumcarcinoma 18
+73 125 5.13 111 obese 43 mammacarcinoma 10
+26 125 16.58 18 normal 84 bronchialcarcinoma 7
+55 150 4.3 27 cachectic 68 glioblastoma 14
+59 150 14.50‡ 211 normal 70 lymphoma 16
+99 150 19.05 176 normal 73 pancreascarcinoma 5
+63 150 19.41 43 obese 71 pneumonia 4
+46 200 22.79 105 normal 74 pneumonia,pleuralmesothelioma 16
+40 200 30.6 6 obese 98 acutearterialembolism 9
+34 200 31.73 20 cachectic 73 ileus,sigmacarcinoma 16
+19 200 78.64 n.s. normal 52 melanoma 21
+120 250 38.2 20 normal 60 carcinomaofthethyroidgland 11
+36#
+113†
+*,LOD:nofentanylconcentrationaboveLODcouldbedetected;n.s.:notspecified;cup:carcinomaofunknownprimarius.
+†Casenotincluded.
+‡patchdefective.
+#materialnotsufficient.
+from12.5mg/h(4%),25mg/h(33%),50mg/h(11%),62.5mg/h
+TableIV
+SummaryStatistics* (4 %), 75mg/h (11 %) and 100mg/h (22 %) up to .100mg/h
+(15 %);insomecases, morethanonepatchwasadministered. In
+Fentanyl Minimum Maximum Median Mean 95%CI Number
+two cases, the fentanyl dose could not be investigated correctly:
+dose fentanyl fentanyl (mg/L) (mg/L) ofcases
+(mg/h) conc.(mg/L) conc.(mg/L) in Case 125, a combination of one 75 and one 60mg/h patch
+25 1.14(n.d.) 28.43 3.20 6.15 3.00–9.30 21(29) (135mg/h), and in Case 127, an application of one 120mg/h
+50† 1.05(n.d.) 19.19 5.15 5.78 4.68–6.88 40(45) patchwasdeclaredinourquestionnaire.
+75 1.47(n.d.) 20.24 7.00 7.75 5.28–10.22 15(16)
+100 1.76 39.32 8.00 12.95 6.73–19.16 14
+125 1.86(n.d.) 16.58 4.40 6.81 n.c. 4(5) Fentanylconcentrationsinvivo
+.125† 4.3 78.64 26.70 30.59 n.c. 8(9)
+For 14 cases, the fentanyl concentration was below LOD
+*Mean, median, minimum and maximum fentanyl concentrations determined in postmortem (Table V). The concentrations of the remaining 13 cases
+peripheralbloodsamplesfordifferentpatchdoses,aswellasthenumberofpatientsforeach rangedfrom1.06to3.64mg/L;morethan80%ofthecaseshad
+dosegroup,aredisplayed.CaseswithconcentrationsbelowLODorwithdefectivepatcheswere concentrations below 2mg/L. Mean, median, minimum and
+excludedfromstatisticalcalculation;totalnumberofallcasesandthecorrespondingminimum
+maximum of fentanyl concentrations determined in in vivo
+concentrations are shown in parentheses; n.c.: not calculated because of small number of
+samples;n.d.:notdetected.†Concentrationsofcaseswithdefectivepatcheswerenotincluded specimens for different patch doses are displayed in Table VI.
+incalculation. Because of the small sample, no 95% CI was calculated. The
+186 Andresenetal.
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+previously mentioned two cases (125, 127) were excluded Theabsentcorrelationbetweendoseandbloodconcentration
+fromfurthercalculationsbecauseoftheirnonstandarddoses. promptedtheauthorstoinvestigateapossibleinfluenceofindi-
+vidualphysiquesonthefindings.Consideringthatfentanylisdis-
+tributed to adipose compartments (19), postmortem blood
+Relationofdosetofentanylconcentration
+levels might be higher in persons who are obese. Therefore,
+Thelinearrelationshipofthemeasuredfentanylconcentrations
+blood concentrations after fentanyl doses of 25 and 50mg/h
+in blood or serum to the particular transdermal fentanyl dose
+were displayed with reference to the physique of the deceased
+was determined for postmortem results (Figure 1) and in vivo
+(designated as cachectic, normal and obese; Figure 4). The
+samples(Figure2).
+groupsofhigherpatchdosesweretoosmallforinclusioninthe
+analysis. In the fentanyl doses of 25mg/h (Figure 4A) and
+50mg/h(Figure4B),bloodlevelsareverysimilarinallthreecat-
+Discussion egories, thus, no distinct influence of the proportion of adipose
+Postmortemconcentrations tissuecanbeconcluded.
+In14cases,nofentanylcouldbedetectedaboveLOD.Inthese
+patients, Durogesic patches were placed from within a few
+hours to up to one day before death (Cases 23, 54, 87, 91 and Comparingthepostmortemresultswithliteraturedata
+112),ortwodaysbeforedeath(Case33).Insixofthesecases, Despite numerous articles presenting fatal fentanyl intoxica-
+only25mg/hpatcheswereapplied.Intheremainingtwocases tions,thereareonlyafewcasesinwhichthemodeofadminis-
+(72,81),noobviousexplanationwasfoundforthelowconcen- trationandthedoseareknown,andcorrespondingpostmortem
+trations in blood, with doses of 75 and 125mg/h and periods fentanyl concentrations of peripheral blood samples are
+oftherapywithfentanylofmorethan10months. available.
+The correlation between the fentanyl dose and the fentanyl Edinboro et al. reported a fatal fentanyl intoxication after a
+level in postmortem blood samples was only modest (r¼ transdermal dose of 300mg/h, with blood concentration (vena
+0.596; see Figure 1). Furthermore, if the five cases with femoralis) of 25mg/L (20). Thompson et al. reported three
+fentanyl doses of 200 or 250mg/h were omitted, only a minor cases of fentanyl toxicity with 5, 10 and 120mg/L fentanyl in
+relationship between dose and concentration could be peripheral blood (v. femor.) after 100, 150 and 300mg/h, re-
+observed (r¼0.286; see Figure 3). In the living patients, spectively (21). Olson et al. published five overdoses with 50,
+despite the interindividual variability, there was a high linear 75, 100, 275 and 325mg/h fentanyl patches corresponding to
+relationship (r¼0.742; see Figure 2). Our number of in vivo 5.1, 16.0, 13.0, 26.4 and 20.1mg/L (v. femor.) (22). Recently,
+samples, however, is too small for a definite interpretation of Jumbelic reported some cases of deaths by fentanyl drug over-
+thesefindings. dose in which the decedents were legitimately prescribed fen-
+tanyl(23).Allofthemdiedduringthefirstfewdaysoffentanyl
+patch application, with two persons having received 50mg/h
+TableV and two persons having received 75mg/h doses, with blood
+Fentanyl Concentrations (mg/L) Determined in In Vivo Serum Samples, Administered Dose of concentrations (subclavian or femoral) of 10, 14, 19 and
+Fentanyl(asTTS)andAgeforEachSubject*
+22mg/L,respectively(threewerereportedasopioidnaı¨ve).
+CaseNo. Age Fentanyldose(mg/h) Fentanylconc.(mg/L) Martin et al. found 4.0 to 54mg/L (mean¼18) in 27 cases
+offatal fentanyl intoxications(24),but, unfortunately, transder-
+145 40 12.5 ,LOD
+121 77 25 ,LOD mal doses and origin of blood (central versus peripheral) were
+147 42 25 ,LOD not reported. Therefore, a retrospective correlation could not
+131 69 25 ,LOD be checked and higher concentrations due to an analysis of
+136 82 25 ,LOD
+138 69 25 ,LOD heart blood instead of venous blood [as demonstrated, for
+139 67 25 ,LOD example, by Marquard and Tharrat (11) and Coopman (25)]
+142 64 25 ,LOD
+144 56 25 ,LOD couldnotbeexcluded.
+146 57 25 ,LOD In Figure 5, the concentrations of the previously mentioned
+140 60 25 1.06
+fatal intoxications with known doses (20–23), and four
+126 71 50 1.11
+129 65 50 2.34
+123 64 62.5 ,LOD
+137 62 75 ,LOD
+143 77 75 ,LOD TableVI
+132 68 75 2.31 SummaryStatistics*
+133 48 100 1.23
+134 70 100 1.34 Fentanyl Minimumfentanyl Maximum Median Mean Numberof
+122 68 100 1.67 dose(mg/h) conc.(mg/L) fentanylconc. (mg/L) (mg/L) cases
+130 52 100 1.71 (mg/L)
+135 75 100 1.73
+12.5–50 1.06(n.d.) 2.34 1.11 1.50 3(13)
+124 73 100 2.65
+127 71 120 1.55† 62.5–200 1.23(,LOD) 3.64 2.15 1.73 9(12)
+125 69 135 ,LOD†
+141 65 175 3.11 *Mean, median, minimum and maximum fentanyl concentrations determined in in vivo serum
+128 59 200 3.64 samplesfordifferentpatchdoses,aswellasthenumberofpatientsforeachdosegroup,are
+displayed.CaseswithconcentrationsbelowLODwereexcludedfromstatisticalcalculation;the
+*,LOD:nofentanylconcentrationaboveLODcouldbedetected. total number of all cases and the corresponding minimum concentration are shown in
+†Notincludedincalculationsbecauseofnon-standardpatchdoses. parentheses.Cases125and127arenotincluded;n.d.:notdetected.
+Fentanyl:ToxicorTherapeutic?PostmortemandAntemortemBloodConcentrationsAfterTransdermalFentanylApplication 187
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+Figure1. Correlationoffentanyldoses(mg/h)andfentanylconcentrationsinpostmortembloodsamples(mg/L).OnlycaseswithconcentrationsaboveLOQaredisplayedand
+thetwocaseswithdefectivepatcheswereexcluded(n¼102of118).Statisticalanalysisyieldedthefollowingresults:r¼0.596;r2¼0.355(p,0.0001).
+Figure2. Correlationoffentanyldoses(mg/h)andfentanylconcentrationsininvivoserumsamples(mg/L).OnlycaseswithconcentrationsaboveLOQaredisplayed(n¼12
+of27).Statisticalanalysisyieldedthefollowingresults:r¼0.742;r2¼0.552(p¼0.005).
+Figure3. Correlationoffentanyldoses(mg/h)andfentanylconcentrations(mg/L)inpostmortembloodsamples.Onlycaseswithdosesupto150mg/handconcentrations
+above LOQ are displayed, the two cases with defective patches were excluded (n¼98 of 118). Statistical analysis yielded the following results: r¼0.286; r2¼0.082
+(p,0.005).
+additional cases that were examined in our laboratory inde- cause of death and cases considered to be without fentanyl
+pendent of this study as routine cases (Cases 148-151; see overdosage.
+Table I) are incorporated in Figure 1. This illustrates that in Of course, the circumstances of the case, including other
+those intoxications with transdermal fentanyl, most of the detectedmedicationsthatcouldleadtomixedoverdoses,orpos-
+detectedconcentrationsarebeyondtheconcentrationlevelsof sibly pharmacokinetic interaction [fentanyl is primarily metabo-
+our study, as presented in the cases with therapeutic fentanyl lized by cytochrome P450 3A4 (26)], as well as concomitant
+administration. However, there is a considerable overlap disease(s) and a possibly nonexistent opioid tolerance must be
+between cases in which fentanyl played a relevant role in the considered for interpretive purposes. Consequently, cases with
+188 Andresenetal.
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+Figure4. Boxplotsforfentanylpatchdosesof25mg/h(A)and50mg/h(B)inrelationtothephysiqueofthepersons.Dataoutsidethe1.5interquartileranges(IQR)are
+displayedasdots,andcanbeconsideredasoutliers;dataoutsidethethreefoldIQR(stars)canbemarkedasextremum.Thedifferencesbetweenthesethreegroupswerenot
+significant,neitherat25mg/hnorat50mg/hdoses.
+concentrationsfitting intoour“therapeutic area”ofFigure1 can and 14mg/L in two cases in which the finding of fentanyl
+alsobefatalfentanylintoxications.Suchcaseswerepresented,for was considered incidental (3). Martin et al. found 3.1 to
+example, by Jumbelic(23) andThompson et al.(21) (two cases 14mg/L in five cases in which fentanyl was detected inciden-
+with 5 and 10mg/L fentanylinthebloodafterdoses of 100and tally (administered not exclusively by a transdermal route)
+150mg/h). Moreover, three of the five cases of supposed (24). Obviously, there is a considerable overlap in concentra-
+fentanyloverdosesreportedbyOlsonetal.fallintothiscategory tion ranges of cases in which fentanyl was determined to
+(22).Thisstudyincludedcaseswithnaturalcausesofdeathwith have played a role in the death and those in which fentanyl
+no evidence or suspicion of misuse or overdose that were inde- was considered as therapeutic or noncontributory (see
+pendently attested to by two physicians, the second of which a Figures 5 and 6). This was also discussed extensively in the
+specialistforlegalmedicine.However,acontributoryroleoffen- review of Palmer (6). Despite our intention and these com-
+tanyl, even in therapeutic levels, could not be completely prehensive data, determining a threshold level that would
+excluded. For example, the deaths could have been due to fen- enable the discrimination between toxic or nontoxic concen-
+tanylrespiratorydepressionincasesofpneumoniaorpulmonary trations of fentanyl is not possible based on our data and
+edema. various data from the literature.
+In Figure 6, results of routine cases at the Institute of Legal
+Medicine with non-toxicological causes of deaths (see Table II)
+were integrated into Figure 1. Additionally, two cases from Comparingtheantemortemresultswithliteraturedata
+Anderson and Muto (2), and one case from Kuhlmann et al. (3), Our data of living patients (Tables V and VI) fit very well with
+all classified as therapeutic fentanyl concentrations, were other fentanyl levels reported in literature (see Figure 7). In
+integrated. the manufacturer’s technical information, serum concentra-
+Based on their results of 25 postmortem cases, Anderson tions of 0.3+0.2, 0.6+0.3, 1.4+0.5, 1.7+0.7 and 2.5+
+and Muto drew the conclusion that postmortem blood fen- 1.2mg/L for patch doses of 12.5, 25, 50, 75 and 100mg/h, re-
+tanyl levels following therapeutic administration can range up spectively,weredeterminedduringthefirst72hoursofadmin-
+to 7mg/L (2). Kuhlmann et al. reported concentrations of 10 istration of the fentanyl TTS system (27). Twenty-four hours
+Fentanyl:ToxicorTherapeutic?PostmortemandAntemortemBloodConcentrationsAfterTransdermalFentanylApplication 189
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+Figure5. Concentrationsinpostmortemsamplesaftertherapeuticadministrationoffentanylinrelationtothedose(black)andconcentrationsinpostmortemsamplesincases
+offentanylintoxications(diamond¼casesfromliterature;triangle¼routineCases148–151;seeTableI).
+Figure 6. Concentrations in postmortem samples after therapeutic administration of fentanyl in relation to the dose (black), combined with concentrations of postmortem
+samplesinsixroutinecasesattheInstituteofLegalMedicinewithnon-toxicologicalcausesofdeath(square;seeTableII),twocasesfromAndersonandMuto(circle),and
+onecasefromKuhlmannetal.(triangle).
+after application of fentanyl patches (75mg/h), mean serum 1.72 and 1.69mg fentanyl per L. Also, for the dose of 25mg/h,
+concentration was 1.9+0.9mg/L (28). Consistent with this, the difference was evident: mean concentration postmortem
+Thompson et al. reported three patients with doses of 25– was 6.15mg/L, and a maximum of 1.06mg/L was detected
+50mg/h in which no fentanyl could be detected (LOQ was in vivo (see Tables IV and VI). Therefore, our results demon-
+2mg/L), whereas, after receiving doses of 100 and 300mg/h strate once more that there is no consistent relationship
+for more than three months, they found higherconcentrations between in vivo and postmortem blood fentanyl
+(8.5and 9.9mg/L,respectively)(21). concentrations.
+We considered a possible analytical bias as reason for the
+higher concentrations in postmortem samples and discussed
+Comparisonofpostmortemwithantemortem the fact that in cases of living people, serum samples were
+concentrations measured, whereas whole blood samples were used in post-
+This study demonstrated a modest correlation between fen- mortemsubjects.Accordingtotheliterature,fentanylisdistrib-
+tanyl concentrations in serum and the transdermal fentanyl uted equally between blood and serum (red cell/plasma
+dosesforinvivosamples(Figure2),butonlyasmalllinearre- partition coefficient of 1.01+0.0083) (29, 30, 31); therefore,
+lation between blood levels and doses in postmortem speci- we assumed that concentrations determined in serum and
+mens(Figures1and3). wholebloodsampleswouldbecomparable.
+Postmortem concentrations were considerably higher than Furthermore,theproteinbindingoffentanylis70–90%(28).
+concentrations of in vivo samples. Antemortem, no fentanyl After death, changes in blood pH can cause an increase of free
+above LOD could be measured in more than half of the cases; fentanyl(32).Therefore,theuseofananalyticalmethoddeter-
+all cases showed concentrations below 4mg/L. In our post- miningonlythefreeportionofthesubstancecouldleadtodif-
+mortem cases, nearly half of the concentrations were below ferencesinpostmortemandantemortemfentanyllevels.Inour
+5mg/L (thereof 25% below LOD); only one-fifth of the cases procedure,wedeterminedthefreeandprotein-boundportions
+showed fentanyl levels above 10mg/L (Tables III and V). For of the substance, thus, changes in protein binding cannot be
+example, for doses of 100mg/h, the mean and medians were responsible for the higher fentanyl level postmortem, as
+postmortem 8.00 and 12.95mg/L, respectively, and in vivo opposedtotheantemortemlevel.
+190 Andresenetal.
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+Figure7. Concentrationsinantemortemserumsamplesinrelationtothefentanyldosecomparedtodatafromliterature[squares(27),dots(21)andtriangle(28)].
+We then considered that a longer time interval between were caused by reduced weight; however, an evaluation of the
+death and specimen acquisition could be another reason for physique showed no significant influence on blood fentanyl
+higher postmortem concentrations. Thompson et al., for levels(Figure 4).Indications forsignificantlyalteredpharmaco-
+example, concluded that due to the large volume of distribu- kinetics in elderly people (more than 60 years of age) could
+tion of fentanyl, the redistribution may contribute to higher notbefound(33,37,38).
+blood levels as postmortem time to autopsy increases (33). In Additional medication leading to altered pharmacokinetic
+our study, the time between death and sampling ranged from effects by the inhibition of CYP 3A4 could be another reason
+1 to 41 days: 1–4 days (14%), 5–8 days (28%), 9–12 days for higher fentanyl levels (39). Although most of the studies
+(26%), 13–16 days (23%) and 17–41 days (9%) (see Table I). discovered zero, or minimal, effects of CYP 3A4 inhibitors (6,
+At the time of sampling, putrescence was documented in 8% 40, 41), Ibrahim et al. concluded that because fentanyl is a
+of the cases. In Figure 8, for example, the relation between highhepaticextractiondrug,theremovalofthedrugfromthe
+the postmortem interval (the time of death to the time of blood is more dependent on total blood flow though the liver
+specimen collection) and fentanyl concentration is displayed than on the intrinsic activity of the involved enzymes (40).
+for a patch dose of 25mg/h (data for other doses are not Because most of our patients were critically ill, a modified
+shown, but they were even less significant). Concentrations organ function might be conceivable. These factors could be
+will not be inevitably higher after a longer postmortem inter- important in particular cases, but could not explain the entire
+val. Postmortem changes during the first hours after death, as differenceofpostmortemandantemortemresults.
+described, for example, by several authors (34–36) could not At present, there is no adequate explanation for the higher
+be explored in our study because the minimum postmortem fentanyl concentrations in postmortem samples (median of all
+interval was one day. samples postmortem 5.6, mean 9.1mg/L; in vivo 1.71 and
+In general, it must be taken into consideration that in our 1.96mg/L, respectively). One possible explanation might be
+study, a special sample of patients was investigated: more than postmortemredistribution(PMR).
+90% of them were older than 60 years, more than 60% had The phenomenon of PMR has been known for many years.
+oncological diseases and more than 25% were cachectic. It is PMRresultsinhigherconcentrationsofdrugsinbloodsamples
+possible that the higher postmortem fentanyl blood concentra- than true concentrations at time of death, possibly leading to
+tionsobservedinourgroupwere,inpart,generatedbyinterin- misinterpretation by inexperienced persons, and potentially
+dividual factors. It is possible that the higher concentrations havingseriousconsequences(42,43).
+Figure8. Relationoffentanylbloodconcentration(mg/L)andtimebetweendeathandsampling(days)insubjectswith25mg/hpatchesandfentanylconcentrationsabove
+LOQ(n¼20).
+Fentanyl:ToxicorTherapeutic?PostmortemandAntemortemBloodConcentrationsAfterTransdermalFentanylApplication 191
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+With postmortem cell death, subsequent loss of membrane relevant postmortem changes in blood concentration occur
+integrityanddecreasingpH,substancesdiffusefromtissueinto rapidly in the first hours after death. Admittedly, such relevant
+the adjacent circulatory compartment. Neutral or acidic drugs changes did not occur in every case. Forexample, Olson et al.
+are less affected by this phenomenon (42, 44). Primarily basic found,inonecase,nochangeinfentanylconcentration(5.0to
+and strongly lipophilic drugs with a volume of distribution 5.1mg/L), and in two cases a rise from “none detected” to 2.0
+greater than 3L/kg are most likely to undergo PMR (45, 46). and 2.2mg/L, respectively. Moreover, there was a poor correl-
+As demonstrated by Luckenbill et al., it is difficult to predict ation found in the change in concentration between FB1 and
+theimpactofthesemultiplevariables,suchasvolumeofdistri- FB2collectiontimes.
+bution, water solubility and pKa on postmortem redistribution Alterations in blood concentrations during the early post-
+(47).Becauseofthesepostmortemchanges,estimatinginvivo mortemperiodwerealsodemonstratedinarecentlypublished
+drug concentrations from postmortem blood samples is not animal study. Ceelen et al. compared three groups of rabbits
+possible, as many authors have stated [e.g., Cook and with 50mg/h fentanyl patches and determined blood levels
+Braithwaite(43)]. antemortem and postmortem. They showed that postmortem
+Fentanyl is a lipophilic basic drug with a comparatively high concentrations can be as much as six-fold that of antemortem
+apparent volume of distribution of 3–8L/kg (36), which, in concentrations and increased linearly for at least 48h after
+theory, lends itself to postmortem distribution. However, these death. The concentrations were not significantly influenced by
+large differences between postmortem and antemortem con- the remaining fentanyl in the patches left on the rabbit skin
+centrations (mean concentrations four to nine times higher (50). Considering that animal data should be interpreted care-
+postmortem, depending on the dose of the patch) were unex- fully and cannot be compared directly with human data, these
+pected, all the more so as the distribution ratio for heart/per- results show once more that fentanyl undergoes PMR during
+ipheral blood (c/p ratio) with an average of 1.6 (0.7–4.6) (2), thefirst48hatminimum.
+and 3.48 (0.76–14.91) (22), respectively, could not, a priori,
+predictthisdifference.
+Studies suggest that the pharmacokinetic properties of fen- Conclusion
+tanyl are very different from other related opioids (30, 31).
+Blood or serum concentrations of fentanyl do not correlatewith
+Stoeckel et al. demonstrated that fentanyl was secreted into
+doseseitherantemortemorpostmortem.Moreover,fentanylcon-
+gastricjuiceafterIVinjection(3–4%ofthedose)andapproxi-
+centrationsinpostmortemperipheralbloodsamplescanbecon-
+mately 20% of the dose was located in the stomach wall at
+siderably higher than concentrations of in vivo serum samples
+20min after injection, explained by the entero-systemic recir-
+and therefore could not be compared. Due to the pharmacokin-
+culationofbasicdrugs.Thepharmacokineticpropertiesoffen-
+etics of fentanyl and its high partitioning into peripheral tissues
+tanyl imply a rapid transfer of drug into the peripheral
+and adipose tissue, considerable postmortem redistribution can
+compartment of the two-compartment open model (48). Hug
+occur.However,thereseemstobenoclearrelationshipbetween
+etal.demonstratedinratstudiesanextremelyrapidandexten-
+the postmortem blood concentration and the fentanyl patch
+sive fentanyl uptake by brain, heart and lung tissue and a
+doseorthelengthofthepostmorteminterval.
+slower accumulation by muscle and subcutaneous fat. They
+Wefeelthatourresultscanbeusefulasabeginningdatabase
+determinedanextensiveaccumulationoffentanylinperipheral
+tosupporttheevaluationoffentanylconcentrationsinforensic
+tissue compartments because of the large mass of muscle and
+postmortem toxicology, especially in cases of a known patch
+thehighaffinityoffentanylforfat (19).Therefore,postmortem
+dose.However,awideconcentrationoverlapincaseswithfen-
+diffusionoffentanylfromtissuestoresintothebloodwithsub- tanyl considered to be therapeutic and that which is toxic
+sequent increased solubility and ion-trapping in the acidic
+could be observed. Therefore, despite this substantial data, a
+bloodisconceivable. general guideline for interpretation of blood fentanyl concen-
+Because the time interval in our study of at least one day trations concerning a possible intoxication cannot be given.
+between death and sampling has no obvious effect on the fen- Postmortem fentanyl concentrations cannot be used in isola-
+tanyl concentration (see Figure 8), relevant changes seem to
+tionto determinewhether intoxication occurred.The physical
+occurduringthefirstfewhoursafterdeath.Thisobservationis
+stateoftheperson,apossibledrugtoleranceandthepainlevel
+in agreement with the investigations of other authors, who
+ofthepatientarealsorelevant.
+could demonstrate considerable redistribution of drugs during
+If the suspicion of a fatal fentanyl intoxication exists, it is
+thefirst6–8hpostmortem(36,49).
+prudent to request the medical historyof the deceased person
+In their study, Olson et al. examined seven cases in which
+inadditiontotheautopsyfindings,touncoverindicationsfora
+femoral blood was obtained at two postmortem intervals:
+possible interaction of medication, a lackof tolerance, dose es-
+shortly after death (FB1) (between 2.5 and 6.0h) and at
+calation,oradiscrepancybetweenprescribedandadministered
+autopsy (FB2) (between 7.0 and 53h), with a mean difference
+doses or numbers of fentanyl patches. Measured fentanyl con-
+of 17.6h between the two collection times. At FB1, fentanyl
+centrations must be interpreted holistically, with respect to all
+concentrations ranged from “none detected” to 14.6mg/L
+aspectsofthecase.
+(mean 4.6), at FB2 from 2.0 to 52.5mg/L (mean 17.3). In four
+of the seven cases, an increase of fentanyl concentration over
+time was detected, but a poor correlation was found between
+Acknowledgment
+the change in concentrations of FB1 and FB2 when compared
+with the time elapsed between these two collections (22). The authors thank Prof. Dr. med. Helge Beck and Dr. med.
+Thesedatasupportourassumptionthat,inthecaseoffentanyl, Kamayni Agarwal, Department of Anaesthesiology, University
+192 Andresenetal.
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+Medical Center Hamburg-Eppendorf, for theirassistance in our 22. Olson, K., Luckenbill, K., Thompson, J., Middleton, O., Geiselhart,
+study. Thanks to the “Johanna und Fritz Buch Geda¨chtnis- R., Mills, K. et al. (2010) Postmortem redistribution of fentanyl in
+Stiftung”forsupportingourstudy. blood.AmericanJournalofClinicalPathology,133,447–453.
+23. Jumbelic, M. (2010) Deaths with transdermal fentanyl
+patches.AmericanJournalofForensicMedicineandPathology,31,
+18–21.
+24. Martin,T.,Woodall,K.,McLellan,B.(2006)Fentanylrelateddeaths
+in Ontario, Canada: Toxicological findings and circumstances of
+References death in 112 Cases (2002- 2004). Journal of Analytical
+Toxicology,30,603–610.
+1. Henderson, G. (1991) Fentanyl-related deaths: Demographics, cir-
+25. Coopman, V., Cordonnier, J., Pien, K., Varenbergh, D. (2007)
+cumstances, and toxicology of 112 cases. Journal of Forensic
+LC-MS/MS analysis of fentanyl and norfentanyl in a fatality due to
+Science,36,422–433.
+application of multiple duragesic transdermal therapeutic systems.
+2. Anderson, D., Muto, J. (2000) Duragesic transdermal patch:
+ForensicScienceInternational,169,223–227.
+Postmortem tissue distribution of fentanyl in 25 cases. Journal of
+26. Hallberg, P., Marte´n, L., Wadelius, M. (2006) Possible fluconazole-
+AnalyticalToxicology,24,627–634.
+fentanyl interaction-a case report. European Journal of Clinical
+3. Kuhlmann, J.J., McCaulley, R., Valouch, T., Behonick, G. (2003)
+Pharmacology,62,491–492.
+Fentanyl use, misuse, and abuse: A summary of 23 postmortem
+27. Janssen Pharmaceutica and Products (2009) Pharmaceutica and
+cases.JournalofAnalyticalToxicology,27,499–504.
+products. Duragesic (fentanyl transdermal sytem) full prescribing
+4. Reeves,M.,Ginifer,C.(2002)Fatalintravenousmisuseoftransder-
+information.Titusville,FL.
+malfentanyl.MedicalJournalofAustralia,177,552–553.
+28. Latasch, L., Lu¨ders, S. (1989) Transdermal fentanyl against post-
+5. Ferner, R. (2008) Post-mortem clinical pharmacology. British
+operative pain. Acta Anaesthesiologica Belgica, 40, 113–119. JournalofClinicalPharmacology,66,430–443.
+29. Bower, S. (1982) The uptake of fentanyl by erythrocytes. Journal
+6. Palmer, R. (2010) Fentanyl in postmortem forensic toxicology.
+ofPharmacyandPharmacology,34,181–185. ClinicalToxicology,48,771–784.
+30. Bower, S., Hull, C. (1982) Comparative pharmacokinetics
+7. Lilleng,P.,Mehlum,L.,Bachs,L.,Morild,I.(2004)Deathsafterintra-
+of fentanyl and alfentanil. British Journal of Anaesthesia, 54,
+venous misuse of transdermal fentanyl. Journal of Forensic
+871–877.
+Science,49,1364–1366.
+31. Meuldermans,W.,Hurkmans,R.,Heykants,J.(1982)Plasmaprotein
+8. Kramer, C., Tawney, M. (1998) A fatal overdose of transdermally
+bindinganddistributionoffentanyl,sufentanil,alfentanilandlofen-
+administered fentanyl. Journal of the American Osteopathic
+tanil in blood. Archives Internationales de Pharmacodynamie et
+Association,98,385.
+Therapie,257,4–19.
+9. Woodall, K., Martin, T., McLellan, B. (2008) Oral abuse of fentanyl
+32. Mather, L. (1983) Clinical pharmacokinetics of fentanyl and its
+patches (Duragesic): Seven case reports. Journal of Forensic
+newerderivatives.ClinicalPharmacokinetics,8,422–446.
+Science,53,222–225.
+33. Thompson, J., Bower, S., Liddle, A., Rowbotham, D. (1998)
+10. Coon, T., Miller, M., Kaylor, D., Jones-Spangle, K. (2005) Rectal in-
+Perioperative pharmacokinetics of transdermal fentanyl in elderly
+sertion of fentanyl patches: A new route of toxicity. Annals of
+and young adult patients. British Journal of Anaesthesia, 81,
+EmergencyMedicine,46,437–438.
+152–154.
+11. Marquardt,K.,Tharrat,R.(1994)Inhalationabuseoffentanylpatch.
+34. Pohland, R., Bernhard, N. (1997) Postmortem serum and tissue re-
+JournalofToxicology—ClinicalToxicology,32,75–78.
+distribution of fluoxetine and norfluoxetine in dogs following oral
+12. Klockgether-Radke, A., Gaus, P., Neumann, P. (2002)
+administration of fluoxetine hydrochloride (Prozac). Journal of
+OpioidintoxikationdurchtransdermalesFentanyl.Anaesthesist,51,
+ForensicScience,42,812–816.
+269–271.
+35. Pounder, D., Hartley, A., Watmough, P. (1994) Postmortem
+13. Rose, P., Macfee, M., Boswell, M. (1993) Fentanyl transdermal
+redistribution and degradation of dothiepin. Human case studies
+systemoverdosesecondarytocutaneoushyperthermia.Anesthesia&
+andananimalmodel.AmericanJournalofForensicMedicineand Analgesia,77,390–391.
+Pathology,15,231–235. 14. Newshan, G. (1998) Heat-related toxicity with the fentanyl trans-
+36. Moriya, F., Hashimoto, Y. (1999) Redistributionof basic drugsinto
+dermal patch. Journal of Pain and Symptom Management, 16,
+cardiac blood from surrounding tissues during early stages post-
+277–278.
+mortem.JournalofForensicScience,44,10–16.
+15. Flannagan, L., Butts, J., Anderson, W. (1996) Fentanyl patches left
+37. Kharasch,E.,Hoffer,C.,Whittington,D.(2004)Influenceofageon
+on dead bodies—Potential source of drug for abusers. Journal of
+thepharmacokineticsandpharmacodynamicsoforaltransmucosal
+ForensicScience,41,320–321.
+fentanylcitrate.Anesthesiology,101,738–743.
+16. Kronstrand, R., Druid, H., Holmgren, P., Rajs, J. (1997) A clusterof
+38. Scott, J., Stanski, D. (1987) Decreased fentanyl and alfentanil dose
+fentanyl-related deaths among drug addicts in Sweden. Forensic
+requirementswithage.Asimultaneouspharmacokineticandphar-
+ScienceInternational,88,185–193.
+macodynamic evaluation. Journal of Pharmacology and
+17. Smialek,J.,Levine,B.,Chin,L.,Wu,S.,Jenkins,A.(1994)Afentanyl
+ExperimentalTherapeutics,240,159–166.
+epidemic in Maryland 1992. Journal of Forensic Science, 39,
+39. Jin, M., Gock, S., Jannetto, P., Jentzen, J., Wong, S. (2005)
+159–164.
+Pharmacogenomics as molecular autopsy for forensic toxicology:
+18. Paul, L. et al. (2009) Richtlinie der GTFCh zur Qualita¨tssicherung
+Genotyping cytochrome P450 3A4*1B and 3A5*3 for 25 fentanyl
+bei forensisch-toxikologischen Untersuchungen (Guidelines for
+cases.JournalofAnalyticalToxicology,29,590–598.
+quality assurance in forensic-toxicological analyses). Toxichem
+40. Ibrahim, A., Feldmann, J., Karim, A., Kharasch, E. (2003)
+Krimtech,76,142–176.
+Simultaneous assessment of drug interactions with low- and high-
+19. Hug,C.,Murphy,M.(1981)Tissueredistributionoffentanylandter-
+extractionopioids.Anaesthesiology,98,853–861.
+minationofitseffectsinrats.Anaesthesiology,55,369–375.
+41. Guitton, J., Buronfosse, T., De´sage, M., Lepape, A., Brazier, J.-L.,
+20. Edinboro,L.,Poklis,A.,Trautmann,D.,Lowry,S.,Backer,R.,Harvey,
+Beaune, P. (1997) Possible involvement of multiple cytochrome
+C. (1997) Fatal fentanyl intoxication following excessive transder-
+P450Sinfentanylandsufentanilmetabolismasopposedtoalfenta-
+malapplication.JournalofForensicScience,42,741–743.
+nil.BiochemicalPharmacology,53,1613–1619.
+21. Thompson, J., Baker, A., Bracey, A., Seningen, J., Kloss, J., Strobl, A.
+42. Pounder, J., Jones, G. (1989) Post-mortem drug redistribution—A
+etal.(2007)Fentanylconcentrationsin23postmortemcasesfrom
+toxicological nightmare. Forensic Science International, 45,
+the Hennepin county medical examiner’s office. Journal of
+253–263.
+ForensicScience,52,978–981.
+Fentanyl:ToxicorTherapeutic?PostmortemandAntemortemBloodConcentrationsAfterTransdermalFentanylApplication 193
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
+43. Cook, D., Braithwaite, R., Hale, K. (2000) Estimating antemortem regarding the relationship among femoral blood and liverand heart
+drugconcentrationsfrompostmortembloodsamples:theinfluence tissueconcentrations.JournalofAnalyticalToxicology,32,639–643.
+of postmortem redistribution. Journal of Clinical Pathology, 53, 48. Stoeckel,H.,Hengstmann,J.,Schuettler,J.(1979)Pharmacokinetics
+282–285. of fentanyl as a possible explanation for recurrence of
+44. Suzuki, O., Watanabe, K. (2005) Postmortem redistribution of respiratory depression. British Journal of Anaesthesia, 51,
+drugs, 1st edition. In Drugs and poisons in humans, Suzuki, O. 741–745.
+(ed).Springer,Berlin,Germany. 49. Pounder,J.,Hartley,A.,Watmough,P.(1994)Postmortemredistibu-
+45. Leikin, J., Watson, W. (2003) Post-mortem toxicology: What the tion and degradation of dothiepin. Human case studies and an
+dead can and cannot tell us. Journal of Toxicology—Clinical animal model. American Journal of Forensic Medicine and
+Toxicology,41,47–56. Pathology,15,231–235.
+46. Yarema, M., Becker, C. (2005) Key concepts in postmortem drug 50. Ceelen, L., De Zwart, L., Voets, M., Hillewaert, V., Monbaliu, J.,
+redistribution.ClinicalToxicology,43,235–241. Teuns,G.etal.(2011)Postmortemredistributionoffentanylinthe
+47. Luckenbill, K., Thompson, J., Middleton, O., Kloss, J., Apple, F. rabbit blood. American Journal of Forensic Medicine and
+(2008) Fentanyl postmortem redistribution: Preliminary findings Pathology.DOI:10.1097/PAF.0b013e3181fbbb4
+194 Andresenetal.
+Downloaded
+from
+https://academic.oup.com/jat/article/36/3/182/887968
+by
+guest
+on
+01
+August
+2022
